@@ -1,5 +1,7 @@
 #include <RBDyn/parsers/urdf.h>
 
+#include <cmath>
+#include <limits>
 #include <locale>
 #include <tinyxml2.h>
 
@@ -242,11 +244,14 @@ std::string to_urdf(const ParserResult & res)
 
   auto set_vector = [](XMLElement * e, const char * name, const std::vector<double> & v)
   {
+    // urdfdom (used by RViz, robot_state_publisher...) rejects "inf" so infinite values are written as the largest
+    // finite double instead
+    auto finite = [](double x) { return std::isinf(x) ? std::copysign(std::numeric_limits<double>::max(), x) : x; };
     std::stringstream ss;
     ss.imbue(std::locale::classic());
     for(size_t i = 0; i < v.size(); i++)
     {
-      ss << v[i];
+      ss << finite(v[i]);
       if(i != v.size() - 1)
       {
         ss << ' ';
