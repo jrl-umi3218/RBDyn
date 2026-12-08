@@ -47,6 +47,7 @@ set(HEADERS
     RBDyn/Coriolis.h)
 
 add_library(RBDyn ${SOURCES} ${HEADERS})
+target_compile_features(RBDyn PUBLIC cxx_std_17)
 target_include_directories(
   RBDyn
   PUBLIC $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}>
@@ -60,7 +61,7 @@ else()
 endif()
 set_target_properties(RBDyn PROPERTIES SOVERSION ${PROJECT_VERSION_MAJOR}
                                        VERSION ${PROJECT_VERSION})
-set_target_properties(RBDyn PROPERTIES CXX_STANDARD 11)
+set_target_properties(RBDyn PROPERTIES CXX_STANDARD 20)
 
 install(
   TARGETS RBDyn

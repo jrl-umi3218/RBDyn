@@ -2,21 +2,18 @@ name: "CI - Nix"
 on:
   push:
     branches:
-      - devel
       - master
-      - main
   pull_request:
     branches:
-      - devel
       - master
-      - main
 jobs:
   nix:
     runs-on: "${{ matrix.os }}-latest"
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu]
+        os: [ubuntu, macos]
+        extends: [ "", "pkgs-cpp17", "pkgs-cpp20" ]
     steps:
       - uses: actions/checkout@v7
       - uses: cachix/install-nix-action@v32
@@ -26,7 +23,7 @@ jobs:
           authToken: '${{ secrets.CACHIX_AUTH_TOKEN }}'
           extraPullNames: "ros,gepetto"
       - run: nix flake check -L
-      - run: nix build -L
+      - run: nix build -L ".#${{ matrix.extends }}"
   check:
     if: always()
     name: check-macos-linux-nix

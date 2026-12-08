@@ -7,8 +7,19 @@
     inputs:
     inputs.mc-rtc-nix.lib.mkFlakoboros inputs (
       { lib, ... }:
+      let
+        cppStandards = [
+          "17"
+          "20"
+        ];
+        mkCppOverlay = std: _final: prev: {
+          rbdyn = prev.rbdyn.overrideAttrs {
+            cmakeFlags = prev.rbdyn.cmakeFlags ++ [ "-DCMAKE_CXX_STANDARD=${std}" ];
+          };
+        };
+      in
       {
-        pyOverrideAttrs.rbdyn =
+        overrideAttrs.rbdyn =
           { pkgs-final, drv-prev, ... }:
           {
             src = lib.cleanSource ./.;
@@ -20,6 +31,8 @@
               (lib.cmakeBool "BENCHMARKS" true)
             ];
           };
+        pyOverrideAttrs.rbdyn = { };
+        extends = lib.foldl' (acc: std: acc // { "cpp${std}" = mkCppOverlay std; }) { } cppStandards;
       }
     );
 }
