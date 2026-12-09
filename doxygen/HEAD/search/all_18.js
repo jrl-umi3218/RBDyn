@@ -1,4 +1,6 @@
 var searchData=
 [
-  ['weight_0',['weight',['../classrbd_1_1CoMJacobian.html#afb11cd1bbd3ffeb3eaf6f91cdbf3010c',1,'rbd::CoMJacobian::weight() const'],['../classrbd_1_1CoMJacobian.html#a482eb7f57174cb499efd874a073a0770',1,'rbd::CoMJacobian::weight(const MultiBody &amp;mb, std::vector&lt; double &gt; w)']]]
+  ['x_0',['X',['../structrbd_1_1MultiBodyGraph_1_1Arc.html#a7426487e03bd105101c6f4e266516eb7',1,'rbd::MultiBodyGraph::Arc']]],
+  ['x_20install_1',['Homebrew OS X install',['../index.html#autotoc_md3',1,'']]],
+  ['xt_5f_2',['Xt_',['../classrbd_1_1MultiBody.html#a03ce12a0f6750122cc20c89421460938',1,'rbd::MultiBody']]]
 ];

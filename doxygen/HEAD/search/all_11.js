@@ -1,29 +1,5 @@
 var searchData=
 [
-  ['params_0',['params',['../classrbd_1_1Joint.html#ad5328566a81dc13d2f919262714e195a',1,'rbd::Joint']]],
-  ['paramtovector_1',['paramtovector',['../namespacerbd.html#ae58d89b9695ce6db3c5f9eb07197f51e',1,'rbd::paramToVector(const std::vector&lt; std::vector&lt; double &gt; &gt; &amp;v, Eigen::Ref&lt; Eigen::VectorXd &gt; e)'],['../namespacerbd.html#af03028c48b7da42ff882a8471c9bcbf5',1,'rbd::paramToVector(const MultiBody &amp;mb, const std::vector&lt; std::vector&lt; double &gt; &gt; &amp;v)']]],
-  ['parent_2',['parent',['../classrbd_1_1MultiBody.html#a4ebce38393da8b30ec6aa80b90989c4d',1,'rbd::MultiBody']]],
-  ['parent_5f_3',['parent_',['../classrbd_1_1MultiBody.html#a5a77f6cf7db7dba3b41c47aa71f9758a',1,'rbd::MultiBody']]],
-  ['parents_4',['parents',['../classrbd_1_1MultiBody.html#a47ebc4191ecae80523c9e1277478090b',1,'rbd::MultiBody']]],
-  ['parenttoson_5',['parentToSon',['../structrbd_1_1MultiBodyConfig.html#a588c8309725aebc66868265cc2b5aa1c',1,'rbd::MultiBodyConfig']]],
-  ['parserinput_6',['ParserInput',['../namespacerbd_1_1parsers.html#a8578b943029e74399e94ba9ec80992f4',1,'rbd::parsers']]],
-  ['parserparameters_7',['ParserParameters',['../structrbd_1_1parsers_1_1ParserParameters.html',1,'rbd::parsers']]],
-  ['parserresult_8',['ParserResult',['../structrbd_1_1parsers_1_1ParserResult.html',1,'rbd::parsers']]],
-  ['planar_9',['Planar',['../classrbd_1_1Joint.html#afff99e26b5eeb3d899af433df385f4fdac2828adb78c3ca3bd54403ac28146b44',1,'rbd::Joint']]],
-  ['point_10',['point',['../classrbd_1_1Jacobian.html#a07d7c8400e7b7de45748db549e3050dc',1,'rbd::Jacobian::point() const'],['../classrbd_1_1Jacobian.html#a95d0a2f2301bcd5c5f5c1b47647c6ff5',1,'rbd::Jacobian::point(const Eigen::Vector3d &amp;point)']]],
-  ['pose_11',['pose',['../classrbd_1_1Joint.html#aa32392fa85a8c5367f24d6b00392d257',1,'rbd::Joint']]],
-  ['posejacobian_12',['poseJacobian',['../namespacerbd.html#a277d78c0932c547f7deab0bc98a39120',1,'rbd']]],
-  ['pred_5f_13',['pred_',['../classrbd_1_1MultiBody.html#a618178f0fe860b33c9fa49c515a1fd0d',1,'rbd::MultiBody']]],
-  ['predecessor_14',['predecessor',['../classrbd_1_1MultiBody.html#a199d71d7e3af002fec8809856c7e2350',1,'rbd::MultiBody']]],
-  ['predecessorjoint_15',['predecessorJoint',['../classrbd_1_1MultiBodyGraph.html#a24f73987d22695a35aab86a218946d2d',1,'rbd::MultiBodyGraph']]],
-  ['predecessors_16',['predecessors',['../classrbd_1_1MultiBody.html#aad5419382ca96a67d8a98d9a44c132e9',1,'rbd::MultiBody']]],
-  ['prefix_5fpath_17',['prefix_path',['../namespacerbd_1_1parsers.html#a3c153d162b210b4112e026f80b7cd42d',1,'rbd::parsers']]],
-  ['prism_18',['Prism',['../classrbd_1_1Joint.html#afff99e26b5eeb3d899af433df385f4fda6ab8434106bd98660ed6d2a2ea5db39c',1,'rbd::Joint']]],
-  ['prismx_19',['PrismX',['../classrbd_1_1Joint.html#ab948ec84d396e27779015bccdf303536a8dd925b3afb50905fc0c3d4f79ffb7da',1,'rbd::Joint']]],
-  ['prismy_20',['PrismY',['../classrbd_1_1Joint.html#ab948ec84d396e27779015bccdf303536a260534d401ae5149cf89643e963697af',1,'rbd::Joint']]],
-  ['prismz_21',['PrismZ',['../classrbd_1_1Joint.html#ab948ec84d396e27779015bccdf303536aa4977f4e65cd2d481b4c3081de7a3c63',1,'rbd::Joint']]],
-  ['ptransform_22',['ptransform',['/usr/local/share/doc/SpaceVecAlg/doxygen-html/classsva_1_1PTransform.html#a7d096e7f3a231a6b059d300a7289f52f',1,'sva::PTransform::PTransform()'],['/usr/local/share/doc/SpaceVecAlg/doxygen-html/classsva_1_1PTransform.html#a930b8a61fc9f500c55fd3313f34d9f71',1,'sva::PTransform::PTransform(const PTransform&lt; T2 &gt; &amp;pt)'],['/usr/local/share/doc/SpaceVecAlg/doxygen-html/classsva_1_1PTransform.html#a9fcfb68d5aee00cf6ea4159a66f98cec',1,'sva::PTransform::PTransform(const matrix3_t &amp;rot, const vector3_t &amp;trans)'],['/usr/local/share/doc/SpaceVecAlg/doxygen-html/classsva_1_1PTransform.html#ae826c9c81861ec64fbaa7e615f5db05a',1,'sva::PTransform::PTransform(const quaternion_t &amp;rot, const vector3_t &amp;trans)'],['/usr/local/share/doc/SpaceVecAlg/doxygen-html/classsva_1_1PTransform.html#a769255f0ef1e0c28c8779de8ea84e634',1,'sva::PTransform::PTransform(const quaternion_t &amp;rot)'],['/usr/local/share/doc/SpaceVecAlg/doxygen-html/classsva_1_1PTransform.html#a968cca30c0e21d7ebafd8ac97c8494f9',1,'sva::PTransform::PTransform(const matrix3_t &amp;rot)'],['/usr/local/share/doc/SpaceVecAlg/doxygen-html/classsva_1_1PTransform.html#ac69c898a238d9028245f19521a0e7541',1,'sva::PTransform::PTransform(const vector3_t &amp;trans)'],['/usr/local/share/doc/SpaceVecAlg/doxygen-html/classsva_1_1MotionVec.html#afd10841a85903063ea3c0cca84c209cd',1,'sva::MotionVec::PTransform'],['/usr/local/share/doc/SpaceVecAlg/doxygen-html/classsva_1_1ForceVec.html#afd10841a85903063ea3c0cca84c209cd',1,'sva::ForceVec::PTransform'],['/usr/local/share/doc/SpaceVecAlg/doxygen-html/classsva_1_1PTransform.html',1,'sva::PTransform&lt; typename T &gt;']]],
-  ['ptransform_2eh_23',['PTransform.h',['/usr/local/share/doc/SpaceVecAlg/doxygen-html/PTransform_8h.html',1,'']]],
-  ['ptransformd_24',['PTransformd',['/usr/local/share/doc/SpaceVecAlg/doxygen-html/namespacesva.html#a259dde998fab6de957995eedfdb4d179',1,'sva']]],
-  ['python_5fmotionsubspace_25',['python_motionsubspace',['../structrbd_1_1MultiBodyConfig.html#aefc11a07bcc0bff9437c702095c02ae4',1,'rbd::MultiBodyConfig::python_motionSubspace()'],['../structrbd_1_1MultiBodyConfig.html#a568671e1c89da6df6421e9feeeacb2ca',1,'rbd::MultiBodyConfig::python_motionSubspace(const std::vector&lt; Eigen::MatrixXd &gt; &amp;v)']]]
+  ['q_0',['q',['../structrbd_1_1MultiBodyConfig.html#aa5bc9b892c357f9c59b378a3bc17b335',1,'rbd::MultiBodyConfig']]],
+  ['quattoe_1',['QuatToE',['../namespacerbd.html#a7d00127b1f623476b945e05e88eb95d6',1,'rbd']]]
 ];
