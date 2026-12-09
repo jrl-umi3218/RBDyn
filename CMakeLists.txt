@@ -103,7 +103,7 @@ endif()
 
 if(NANOBIND_BINDINGS)
   if(NANOBIND_DOCUMENTATION)
-      include(cmake/get-sphinx-cmake.cmake)
+    include(cmake/get-sphinx-cmake.cmake)
   endif()
   add_subdirectory(binding/nanobind)
 endif()
