@@ -44,8 +44,15 @@ nanobind_add_module(
   LTO
   # Source code goes here
   src/rbdyn_module/rbdyn_module.cpp
+  src/rbdyn_module/bind_Core.cpp
+  src/rbdyn_module/bind_Algorithms.cpp
   src/rbdyn_module/bind_MultiBodyConfig.cpp
 )
+if(BUILD_RBDYN_PARSERS)
+  target_sources(_rbdyn PRIVATE src/rbdyn_module/bind_Parsers.cpp)
+  target_link_libraries(_rbdyn PRIVATE RBDyn::Parsers)
+  target_compile_definitions(_rbdyn PRIVATE RBDYN_NANOBIND_PARSERS)
+endif()
 jrl_check_python_module_name(_rbdyn)
 target_link_libraries(_rbdyn PRIVATE RBDyn)
 jrl_target_set_default_compile_options(_rbdyn PRIVATE)
@@ -53,8 +60,9 @@ jrl_target_set_output_directory(_rbdyn OUTPUT_DIRECTORY
                                 ${CMAKE_BINARY_DIR}/lib/site-packages/rbdyn
 )
 
-jrl_python_generate_init_py(
-  _rbdyn OUTPUT_PATH ${CMAKE_BINARY_DIR}/lib/site-packages/rbdyn/__init__.py
+configure_file(
+  ${CMAKE_CURRENT_SOURCE_DIR}/__init__.conf.py
+  ${CMAKE_BINARY_DIR}/lib/site-packages/rbdyn/__init__.py
 )
 
 # Display output of stub generation
