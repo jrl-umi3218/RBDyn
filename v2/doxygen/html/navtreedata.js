@@ -72,6 +72,6 @@ var NAVTREEINDEX =
 "structrbd_1_1MultiBodyConfig.html#a7cc337a5ddf91f11bd613ceda5c10d08"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronization';
-var SYNCOFFMSG = 'click to enable panel synchronization';
-var LISTOFALLMEMBERS = 'List of all members';
+const SYNCONMSG = 'click to disable panel synchronization';
+const SYNCOFFMSG = 'click to enable panel synchronization';
+const LISTOFALLMEMBERS = 'List of all members';
