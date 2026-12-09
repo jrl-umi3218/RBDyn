@@ -5,10 +5,8 @@ import sys
 
 import numpy as np
 import pytest
-import sva
-
 import rbdyn
-
+import sva
 
 URDF = """\
 <robot name="test">

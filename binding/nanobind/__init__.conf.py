@@ -1,3 +1,5 @@
+# ruff: noqa: F403, RUF100
+
 import os
 import sys
 

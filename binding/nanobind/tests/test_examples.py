@@ -2,7 +2,6 @@ import subprocess
 import sys
 from pathlib import Path
 
-
 EXAMPLES = Path(__file__).parents[1] / "examples"
 URDF = """\
 <robot name="sample">
@@ -63,7 +62,12 @@ def test_urdf_inspector_from_arbitrary_working_directory(tmp_path):
 
 def test_urdf_inspector_reports_missing_path(tmp_path):
     completed = subprocess.run(
-        [sys.executable, str(EXAMPLES / "inspect_urdf.py"), str(tmp_path / "missing.urdf")],
+        [
+            sys.executable,
+            str(EXAMPLES / "inspect_urdf.py"),
+            str(tmp_path / "missing.urdf"),
+        ],
+        check=False,
         capture_output=True,
         text=True,
     )

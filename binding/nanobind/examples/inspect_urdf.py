@@ -32,8 +32,12 @@ def inspect(path):
     result = rbdyn.parsers.from_urdf_file(str(path))
     model = result.mb
 
-    print(f"robot: {result.name.decode() if isinstance(result.name, bytes) else result.name}")
-    print(f"bodies: {model.nrBodies()}, joints: {model.nrJoints()}, dof: {model.nrDof()}")
+    print(
+        f"robot: {result.name.decode() if isinstance(result.name, bytes) else result.name}"
+    )
+    print(
+        f"bodies: {model.nrBodies()}, joints: {model.nrJoints()}, dof: {model.nrDof()}"
+    )
     total_mass = sum(body.inertia().mass() for body in model.bodies())
     print(f"total mass: {total_mass:.6g}")
 
@@ -79,7 +83,7 @@ def main():
         parser.error(f"URDF file does not exist: {args.urdf}")
     try:
         inspect(args.urdf)
-    except Exception as error:
+    except (OSError, RuntimeError, ValueError) as error:
         parser.error(str(error))
 
 
