@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['manually_20build_20from_20source_0',['Manually build from source',['../index.html#autotoc_md7',1,'']]],
-  ['mc_5frtc_1',['nanobind python bindings for mc_rtc',['../dir_7f0dcc5c70bcdde622944150737aad2c.html#autotoc_md0',1,'']]]
+  ['nanobind_20python_20bindings_20for_20mc_5frtc_0',['nanobind python bindings for mc_rtc',['../dir_7f0dcc5c70bcdde622944150737aad2c.html#autotoc_md0',1,'']]],
+  ['nix_1',['Nix',['../index.html#autotoc_md4',1,'']]]
 ];

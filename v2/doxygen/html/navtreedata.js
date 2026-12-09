@@ -26,7 +26,7 @@ var NAVTREE =
 [
   [ "RBDyn", "index.html", [
     [ "Installing", "index.html#autotoc_md2", null ],
-    [ "Ubuntu LTS (16.04, 18.04, 20.04, 22.04, 24.04)", "index.html#autotoc_md3", null ],
+    [ "Ubuntu LTS (22.04, 24.04, 26.04)", "index.html#autotoc_md3", null ],
     [ "Nix", "index.html#autotoc_md4", null ],
     [ "vcpkg", "index.html#autotoc_md5", null ],
     [ "Homebrew OS X install", "index.html#autotoc_md6", null ],
@@ -69,7 +69,7 @@ var NAVTREEINDEX =
 "Body_8h_source.html",
 "classrbd_1_1Jacobian.html#a30c54e79fa15d7aaec8adb2c2a17bd8c",
 "classrbd_1_1MultiBody.html#ac5d67527b23d83309b47c56a11afe9a0",
-"structrbd_1_1MultiBodyConfig.html#a7cc337a5ddf91f11bd613ceda5c10d08"
+"structrbd_1_1MultiBodyConfig.html#a588c8309725aebc66868265cc2b5aa1c"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

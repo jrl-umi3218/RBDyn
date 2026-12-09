@@ -29,9 +29,6 @@ var annotated_dup =
       [ "MultiBodyGraph", "classrbd_1_1MultiBodyGraph.html", "classrbd_1_1MultiBodyGraph" ],
       [ "TestSuiteConfiguration", "structrbd_1_1TestSuiteConfiguration.html", null ]
     ] ],
-    [ "rbdyn", null, [
-      [ "DllDirectoryManager", "classrbdyn_1_1DllDirectoryManager.html", "classrbdyn_1_1DllDirectoryManager" ]
-    ] ],
     [ "test_rbdyn_parsers", null, [
       [ "TestRBDynParsers", "classtest__rbdyn__parsers_1_1TestRBDynParsers.html", null ]
     ] ],

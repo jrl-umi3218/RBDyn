@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['rbdyn_0',['RBDyn',['../index.html',1,'']]]
+  ['source_0',['Manually build from source',['../index.html#autotoc_md7',1,'']]]
 ];

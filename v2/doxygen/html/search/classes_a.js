@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['node_0',['Node',['../structrbd_1_1MultiBodyGraph_1_1Node.html',1,'rbd::MultiBodyGraph']]]
+  ['parserparameters_0',['ParserParameters',['../structrbd_1_1parsers_1_1ParserParameters.html',1,'rbd::parsers']]],
+  ['parserresult_1',['ParserResult',['../structrbd_1_1parsers_1_1ParserResult.html',1,'rbd::parsers']]]
 ];

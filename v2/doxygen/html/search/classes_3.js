@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['dlldirectorymanager_0',['DllDirectoryManager',['../classrbdyn_1_1DllDirectoryManager.html',1,'rbdyn']]]
+  ['forwarddynamics_0',['ForwardDynamics',['../classrbd_1_1ForwardDynamics.html',1,'rbd']]]
 ];

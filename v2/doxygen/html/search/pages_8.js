@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['homebrew_20os_20x_20install_0',['Homebrew OS X install',['../index.html#autotoc_md6',1,'']]]
+  ['install_0',['Homebrew OS X install',['../index.html#autotoc_md6',1,'']]],
+  ['installing_1',['Installing',['../index.html#autotoc_md2',1,'']]]
 ];

@@ -12,5 +12,6 @@ var searchData=
   ['nrdof_9',['nrDof',['../classrbd_1_1MultiBody.html#aaaaddfba44611ef4a19a090888b229e9',1,'rbd::MultiBody']]],
   ['nrjoints_10',['nrJoints',['../classrbd_1_1MultiBody.html#ae45f8223b7f225e699e9a091a1d2f859',1,'rbd::MultiBody::nrJoints()'],['../classrbd_1_1MultiBodyGraph.html#ac566ff3b5fce861b20d6864bb635e880',1,'rbd::MultiBodyGraph::nrJoints() const']]],
   ['nrnodes_11',['nrNodes',['../classrbd_1_1MultiBodyGraph.html#aa5bff9ddeae50743e7a72002971179a7',1,'rbd::MultiBodyGraph']]],
-  ['nrparams_12',['nrParams',['../classrbd_1_1MultiBody.html#a110467a196e992eba85413472dd8e461',1,'rbd::MultiBody']]]
+  ['nrparams_12',['nrParams',['../classrbd_1_1MultiBody.html#a110467a196e992eba85413472dd8e461',1,'rbd::MultiBody']]],
+  ['numpy_5fcoordinates_13',['numpy_coordinates',['../namespacenumpy__coordinates.html',1,'']]]
 ];

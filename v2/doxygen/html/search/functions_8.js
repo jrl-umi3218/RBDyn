@@ -7,13 +7,14 @@ var searchData=
   ['inertia_4',['inertia',['../classrbd_1_1Body.html#aedf0fb50a02ed939b9fbc67e4f7ed51b',1,'rbd::Body']]],
   ['inertiasubtree_5',['inertiaSubTree',['../classrbd_1_1ForwardDynamics.html#a020c907c1801a0a0eb4095c975a97c51',1,'rbd::ForwardDynamics']]],
   ['inertiatovector_6',['inertiaToVector',['../namespacerbd.html#a18452e108ab24c84ecd5fc372f6f17e5',1,'rbd']]],
-  ['integration_7',['integration',['../namespacerbd.html#af0185b5caec1e1292925e8e4ddd8c636',1,'rbd']]],
-  ['inversedynamics_8',['InverseDynamics',['../classrbd_1_1InverseDynamics.html#a95d57fb181a5c0a2cab373a2fc1c2484',1,'rbd::InverseDynamics']]],
-  ['inversedynamics_9',['inverseDynamics',['../classrbd_1_1InverseDynamics.html#a476dbc1b84043b1ef2cfdc2d47280717',1,'rbd::InverseDynamics']]],
-  ['inversedynamicsnoinertia_10',['inverseDynamicsNoInertia',['../classrbd_1_1InverseDynamics.html#a62e3cd0efc54c727b5fe1e359e5ae9b9',1,'rbd::InverseDynamics']]],
-  ['inversekinematics_11',['InverseKinematics',['../classrbd_1_1InverseKinematics.html#ad8ac966b9ece34c3a3c95daf842084cc',1,'rbd::InverseKinematics']]],
-  ['inversekinematics_12',['inverseKinematics',['../classrbd_1_1InverseKinematics.html#ae3899d5b6efbaef606567ebf52c2897a',1,'rbd::InverseKinematics']]],
-  ['inversestatics_13',['InverseStatics',['../classrbd_1_1InverseStatics.html#a134bc6e9c98b27f21266d9a5b76c4a00',1,'rbd::InverseStatics']]],
-  ['inversestatics_14',['inverseStatics',['../classrbd_1_1InverseStatics.html#a789b578b71c9f48056dd5212ccdb5b7d',1,'rbd::InverseStatics']]],
-  ['ismimic_15',['isMimic',['../classrbd_1_1Joint.html#ac07aa4802c1518da095d129517579606',1,'rbd::Joint']]]
+  ['initialize_5fbounded_5fcoordinates_7',['initialize_bounded_coordinates',['../namespacenumpy__coordinates.html#a55b9a1a6c1c83d46d7cdd8a98a3794a5',1,'numpy_coordinates']]],
+  ['integration_8',['integration',['../namespacerbd.html#af0185b5caec1e1292925e8e4ddd8c636',1,'rbd']]],
+  ['inversedynamics_9',['InverseDynamics',['../classrbd_1_1InverseDynamics.html#a95d57fb181a5c0a2cab373a2fc1c2484',1,'rbd::InverseDynamics']]],
+  ['inversedynamics_10',['inverseDynamics',['../classrbd_1_1InverseDynamics.html#a476dbc1b84043b1ef2cfdc2d47280717',1,'rbd::InverseDynamics']]],
+  ['inversedynamicsnoinertia_11',['inverseDynamicsNoInertia',['../classrbd_1_1InverseDynamics.html#a62e3cd0efc54c727b5fe1e359e5ae9b9',1,'rbd::InverseDynamics']]],
+  ['inversekinematics_12',['InverseKinematics',['../classrbd_1_1InverseKinematics.html#ad8ac966b9ece34c3a3c95daf842084cc',1,'rbd::InverseKinematics']]],
+  ['inversekinematics_13',['inverseKinematics',['../classrbd_1_1InverseKinematics.html#ae3899d5b6efbaef606567ebf52c2897a',1,'rbd::InverseKinematics']]],
+  ['inversestatics_14',['InverseStatics',['../classrbd_1_1InverseStatics.html#a134bc6e9c98b27f21266d9a5b76c4a00',1,'rbd::InverseStatics']]],
+  ['inversestatics_15',['inverseStatics',['../classrbd_1_1InverseStatics.html#a789b578b71c9f48056dd5212ccdb5b7d',1,'rbd::InverseStatics']]],
+  ['ismimic_16',['isMimic',['../classrbd_1_1Joint.html#ac07aa4802c1518da095d129517579606',1,'rbd::Joint']]]
 ];

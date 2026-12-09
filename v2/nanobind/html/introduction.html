@@ -257,6 +257,63 @@
                   
   <section id="introduction">
 <h1>Introduction<a class="headerlink" href="#introduction" title="Link to this heading">#</a></h1>
+<p>The nanobind module is imported as <code class="docutils literal notranslate"><span class="pre">rbdyn</span></code>. Eigen values are exposed as
+NumPy-compatible arrays, while RBDyn vectors and vectors of vectors are mutable
+Python containers:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">rbdyn</span>
+
+<span class="n">mbc</span> <span class="o">=</span> <span class="n">rbdyn</span><span class="o">.</span><span class="n">MultiBodyConfig</span><span class="p">()</span>
+<span class="n">mbc</span><span class="o">.</span><span class="n">q</span><span class="o">.</span><span class="n">resize</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">mbc</span><span class="o">.</span><span class="n">q</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="mf">0.25</span><span class="p">)</span>
+<span class="n">mbc</span><span class="o">.</span><span class="n">q</span><span class="p">[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="mf">0.5</span>
+</pre></div>
+</div>
+<p>Numeric one-dimensional vectors also provide an explicit zero-copy NumPy view:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">q_view</span> <span class="o">=</span> <span class="n">mbc</span><span class="o">.</span><span class="n">q</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">numpy</span><span class="p">()</span>
+<span class="n">q_view</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">=</span> <span class="mf">1.0</span>             <span class="c1"># writes through to ``mbc.q[0]``</span>
+</pre></div>
+</div>
+<p>The view keeps its vector alive, but it borrows the vector’s storage. Do not
+keep a view across <code class="docutils literal notranslate"><span class="pre">append()</span></code>, <code class="docutils literal notranslate"><span class="pre">resize()</span></code>, or another operation that may
+reallocate the vector. Element assignment without changing its size is safe.
+Nested vectors such as <code class="docutils literal notranslate"><span class="pre">mbc.q</span></code> are not one contiguous two-dimensional array;
+request a view for each row instead. Topology arrays returned by
+<code class="docutils literal notranslate"><span class="pre">MultiBody.predecessors()</span></code>, <code class="docutils literal notranslate"><span class="pre">successors()</span></code>, and <code class="docutils literal notranslate"><span class="pre">parents()</span></code> expose the
+same <code class="docutils literal notranslate"><span class="pre">.numpy()</span></code> view method.</p>
+<p>Flat outputs from conversion helpers are already NumPy arrays:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">parameters</span> <span class="o">=</span> <span class="n">rbdyn</span><span class="o">.</span><span class="n">paramToVector</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">mbc</span><span class="o">.</span><span class="n">q</span><span class="p">)</span>
+<span class="n">inertial_parameters</span> <span class="o">=</span> <span class="n">rbdyn</span><span class="o">.</span><span class="n">inertiaToVector</span><span class="p">(</span><span class="n">body</span><span class="o">.</span><span class="n">inertia</span><span class="p">())</span>
+<span class="n">dof_values</span> <span class="o">=</span> <span class="n">rbdyn</span><span class="o">.</span><span class="n">dofToVector</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">mbc</span><span class="o">.</span><span class="n">alpha</span><span class="p">)</span>
+</pre></div>
+</div>
+<p>These arrays are convenient to pass to NumPy code. They represent the result
+of each conversion call and are independent of later changes to the input
+containers.</p>
+<p>The complete runnable examples are in
+<code class="docutils literal notranslate"><span class="pre">binding/nanobind/examples</span></code>:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">basic_model.py</span></code> builds a model from <code class="docutils literal notranslate"><span class="pre">Body</span></code> and <code class="docutils literal notranslate"><span class="pre">Joint</span></code> objects and
+inspects masses and generalized coordinates.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">kinematics_dynamics.py</span></code> runs forward kinematics, a Jacobian, center of
+mass, inverse dynamics computations, and a zero-copy generalized-coordinate
+view alongside flat NumPy conversion results.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">numpy_coordinates.py</span></code> initializes bounded joint coordinates with a seeded
+random generator, mixes direct sequence edits with NumPy view edits, and
+transforms the flattened result with <code class="docutils literal notranslate"><span class="pre">paramToVector</span></code> and <code class="docutils literal notranslate"><span class="pre">vectorToParam</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">inspect_urdf.py</span></code> is a command-line URDF inspector. It accepts any URDF
+path and reports the robot name, body names and masses, joint types and
+topology, limits, total mass, and visual/collision geometry paths or shapes.</p></li>
+</ul>
+<p>From a checkout, run the examples in the project development environment:</p>
+<div class="highlight-console notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>nix<span class="w"> </span>develop
+<span class="gp">$ </span>python<span class="w"> </span>binding/nanobind/examples/basic_model.py
+<span class="gp">$ </span>python<span class="w"> </span>binding/nanobind/examples/kinematics_dynamics.py
+<span class="gp">$ </span>python<span class="w"> </span>binding/nanobind/examples/numpy_coordinates.py
+<span class="gp">$ </span>python<span class="w"> </span>binding/nanobind/examples/inspect_urdf.py<span class="w"> </span>/path/to/robot.urdf
+</pre></div>
+</div>
+<p>The URDF inspector exits with an error when the path does not exist or the
+file cannot be parsed.</p>
 </section>
 
 

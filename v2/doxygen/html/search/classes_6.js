@@ -1,7 +1,5 @@
 var searchData=
 [
-  ['idim_0',['IDIM',['../classrbd_1_1IDIM.html',1,'rbd']]],
-  ['inversedynamics_1',['InverseDynamics',['../classrbd_1_1InverseDynamics.html',1,'rbd']]],
-  ['inversekinematics_2',['InverseKinematics',['../classrbd_1_1InverseKinematics.html',1,'rbd']]],
-  ['inversestatics_3',['InverseStatics',['../classrbd_1_1InverseStatics.html',1,'rbd']]]
+  ['jacobian_0',['Jacobian',['../classrbd_1_1Jacobian.html',1,'rbd']]],
+  ['joint_1',['Joint',['../classrbd_1_1Joint.html',1,'rbd']]]
 ];

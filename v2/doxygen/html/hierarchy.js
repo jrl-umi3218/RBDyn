@@ -1,8 +1,5 @@
 var hierarchy =
 [
-    [ "contextlib.AbstractContextManager", null, [
-      [ "rbdyn.DllDirectoryManager", "classrbdyn_1_1DllDirectoryManager.html", null ]
-    ] ],
     [ "rbd::MultiBodyGraph::Arc", "structrbd_1_1MultiBodyGraph_1_1Arc.html", null ],
     [ "rbd::Block", "structrbd_1_1Block.html", null ],
     [ "rbd::Body", "classrbd_1_1Body.html", null ],

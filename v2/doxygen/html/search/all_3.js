@@ -1,11 +1,25 @@
 var searchData=
 [
-  ['addbody_0',['addBody',['../classrbd_1_1MultiBodyGraph.html#a6c3c7fa80770ae6d0eea6f4f0a294f03',1,'rbd::MultiBodyGraph']]],
-  ['addfulljacobian_1',['addFullJacobian',['../classrbd_1_1Jacobian.html#aaec2f493ca77e71452df775b5926c7d4',1,'rbd::Jacobian::addFullJacobian(const MultiBody &amp;mb, const Eigen::Ref&lt; const Eigen::MatrixXd &gt; &amp;jac, Eigen::MatrixXd &amp;res) const'],['../classrbd_1_1Jacobian.html#ad011e6e4253b18dab261e5f338d8a9bb',1,'rbd::Jacobian::addFullJacobian(const Blocks &amp;compactPath, const Eigen::Ref&lt; const Eigen::MatrixXd &gt; &amp;jac, Eigen::MatrixXd &amp;res) const']]],
-  ['addjoint_2',['addJoint',['../classrbd_1_1MultiBodyGraph.html#a9ea2e5e03771bf756df8c049e45f6aa4',1,'rbd::MultiBodyGraph']]],
-  ['alpha_3',['alpha',['../structrbd_1_1MultiBodyConfig.html#ad76e857df948af50e5fa145d246c12da',1,'rbd::MultiBodyConfig']]],
-  ['alphad_4',['alphaD',['../structrbd_1_1MultiBodyConfig.html#a3cb9e1fc41bb794d465099f605800689',1,'rbd::MultiBodyConfig']]],
-  ['arc_5',['Arc',['../structrbd_1_1MultiBodyGraph_1_1Arc.html',1,'rbd::MultiBodyGraph']]],
-  ['arch_20linux_6',['Arch Linux',['../index.html#autotoc_md11',1,'']]],
-  ['arcs_7',['arcs',['../structrbd_1_1MultiBodyGraph_1_1Node.html#aacec197bdf6de9edf6de089253ffb583',1,'rbd::MultiBodyGraph::Node']]]
+  ['base_5flink_0',['base_link',['../structrbd_1_1parsers_1_1ParserParameters.html#aff2c7c3350edce350ecd169b9439c244',1,'rbd::parsers::ParserParameters']]],
+  ['base_5flink_5f_1',['base_link_',['../structrbd_1_1parsers_1_1ParserParameters.html#a64f438df4c34fec6b5e1ebe2c4cf2300',1,'rbd::parsers::ParserParameters']]],
+  ['basic_5fmodel_2',['basic_model',['../namespacebasic__model.html',1,'']]],
+  ['bindings_20for_20mc_5frtc_3',['nanobind python bindings for mc_rtc',['../dir_7f0dcc5c70bcdde622944150737aad2c.html#autotoc_md0',1,'']]],
+  ['block_4',['Block',['../structrbd_1_1Block.html',1,'rbd']]],
+  ['bodies_5',['bodies',['../classrbd_1_1MultiBody.html#a52767e3de5fcc4325b467c683fe1e200',1,'rbd::MultiBody::bodies() const'],['../classrbd_1_1MultiBody.html#a3374d2c673adf3410c20d0dae9fd1622',1,'rbd::MultiBody::bodies(std::vector&lt; Body &gt; b)']]],
+  ['bodiesbasetransform_6',['bodiesBaseTransform',['../classrbd_1_1MultiBodyGraph.html#ab5ba5afd556777836c18ad7e2183b30e',1,'rbd::MultiBodyGraph']]],
+  ['body_7',['Body',['../classrbd_1_1Body.html',1,'rbd::Body'],['../classrbd_1_1Body.html#ad36a7d8f47a4cf5fbbb8509a7ae9f8a2',1,'rbd::Body::Body(const sva::RBInertiad &amp;rbInertia, std::string name)'],['../classrbd_1_1Body.html#a355196d25893528939552c2ac2791f54',1,'rbd::Body::Body(double mass, const Eigen::Vector3d &amp;com, const Eigen::Matrix3d &amp;inertia, std::string name)']]],
+  ['body_8',['body',['../classrbd_1_1MultiBody.html#a5fa0e1830999b13779f00016988e6ff6',1,'rbd::MultiBody::body(int num) const'],['../classrbd_1_1MultiBody.html#a909b06a783ea5a31ff325c32116c2bab',1,'rbd::MultiBody::body(int num, const Body &amp;b)']]],
+  ['bodyaccb_9',['bodyAccB',['../structrbd_1_1MultiBodyConfig.html#a25fc059a35f32434f2743f91f78c06bb',1,'rbd::MultiBodyConfig']]],
+  ['bodyindexbyname_10',['bodyIndexByName',['../classrbd_1_1MultiBody.html#ad056d159e279848c62eee405d1610e69',1,'rbd::MultiBody::bodyIndexByName(const std::string &amp;name) const'],['../classrbd_1_1MultiBody.html#a47038d119ca3c7f85d31f13b305e773b',1,'rbd::MultiBody::bodyIndexByName() const']]],
+  ['bodyjacobian_11',['bodyJacobian',['../classrbd_1_1Jacobian.html#ad1a6272d0bc55b9303ddd98f9c8288eb',1,'rbd::Jacobian']]],
+  ['bodyjacobiandot_12',['bodyJacobianDot',['../classrbd_1_1Jacobian.html#ae57f41c1fcf41a69cb9b6444fc9eacb3',1,'rbd::Jacobian']]],
+  ['bodynormalacceleration_13',['bodyNormalAcceleration',['../classrbd_1_1Jacobian.html#a650e1c1a9fc5d6e036cab59a40989adb',1,'rbd::Jacobian::bodyNormalAcceleration(const MultiBody &amp;mb, const MultiBodyConfig &amp;mbc) const'],['../classrbd_1_1Jacobian.html#a2c7ffe3ecb96ff9d9f988d44e0ad1484',1,'rbd::Jacobian::bodyNormalAcceleration(const MultiBody &amp;mb, const MultiBodyConfig &amp;mbc, const std::vector&lt; sva::MotionVecd &gt; &amp;normalAccB) const']]],
+  ['bodyposw_14',['bodyPosW',['../structrbd_1_1MultiBodyConfig.html#a68f5498dbe584cc07ca833501688a6e3',1,'rbd::MultiBodyConfig']]],
+  ['bodyvelb_15',['bodyVelB',['../structrbd_1_1MultiBodyConfig.html#a7f8b9fcb9804bf87505c65a0d6e17785',1,'rbd::MultiBodyConfig']]],
+  ['bodyvelocity_16',['bodyVelocity',['../classrbd_1_1Jacobian.html#aa9788ed60fbd5f49783142c2e68ad12d',1,'rbd::Jacobian']]],
+  ['bodyvelw_17',['bodyVelW',['../structrbd_1_1MultiBodyConfig.html#a278db7240fb454ea06bd3dce78a18da9',1,'rbd::MultiBodyConfig']]],
+  ['box_18',['Box',['../structrbd_1_1parsers_1_1Geometry_1_1Box.html',1,'rbd::parsers::Geometry']]],
+  ['build_19',['Build',['../dir_7f0dcc5c70bcdde622944150737aad2c.html#autotoc_md1',1,'']]],
+  ['build_20from_20source_20',['Manually build from source',['../index.html#autotoc_md7',1,'']]],
+  ['building_21',['Building',['../index.html#autotoc_md9',1,'']]]
 ];
