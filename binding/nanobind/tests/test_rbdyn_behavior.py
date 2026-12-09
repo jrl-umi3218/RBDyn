@@ -131,7 +131,9 @@ def test_multibody_and_graph_overloads(parsed):
     graph.addBody(mb.body(0))
     graph.addBody(mb.body(1))
     graph.addJoint(mb.joint(1))
-    graph.linkBodies("base", sva.PTransformd.Identity(), "tip", sva.PTransformd.Identity(), "joint")
+    graph.linkBodies(
+        "base", sva.PTransformd.Identity(), "tip", sva.PTransformd.Identity(), "joint"
+    )
     assert graph.nrNodes() == 2 and graph.nrJoints() == 1
     made = graph.makeMultiBody("base", True)
     assert made.nrBodies() == 2
@@ -185,8 +187,12 @@ def test_config_converter_and_vector_helpers(parsed):
     assert list(rbdyn.vectorToParam(mb, vector)[1]) == list(mbc.q[1])
     assert np.allclose(rbdyn.dofToVector(mb, mbc.alpha), [0.0])
     assert list(rbdyn.vectorToDof(mb, np.array([0.75]))[1]) == [0.75]
-    assert np.allclose(rbdyn.inertiaToVector(rbdyn.sVectorToInertia(rbdyn.inertiaToVector(mb.body(0).inertia()))),
-                       rbdyn.inertiaToVector(mb.body(0).inertia()))
+    assert np.allclose(
+        rbdyn.inertiaToVector(
+            rbdyn.sVectorToInertia(rbdyn.inertiaToVector(mb.body(0).inertia()))
+        ),
+        rbdyn.inertiaToVector(mb.body(0).inertia()),
+    )
 
 
 def test_kinematics_jacobian_dynamics_com_momentum_zmp_idim(parsed):
@@ -240,14 +246,18 @@ def test_kinematics_jacobian_dynamics_com_momentum_zmp_idim(parsed):
     assert rbdyn.computeCoMAcceleration(mb, mbc).shape == (3,)
     rbdyn.computeCentroidalMomentum(mb, mbc, com_position)
     rbdyn.computeCentroidalMomentumDot(mb, mbc, com_position, np.zeros(3))
-    assert rbdyn.computeCentroidalZMP(mbc, np.zeros(3), np.array([0, 0, -9.81]), 0.1).shape == (3,)
+    assert rbdyn.computeCentroidalZMP(
+        mbc, np.zeros(3), np.array([0, 0, -9.81]), 0.1
+    ).shape == (3,)
     assert rbdyn.IMPhi(sva.MotionVecd(np.zeros(6))).shape == (6, 10)
     rbdyn.eulerIntegration(mb, mbc, 0.01)
 
 
 def test_parser_objects_strings_files_options_and_errors(tmp_path):
     urdf = rbdyn.parsers.from_urdf(URDF)
-    filtered = rbdyn.parsers.from_urdf(URDF, fixed=False, filteredLinks=["tip"], withVirtualLinks=False)
+    filtered = rbdyn.parsers.from_urdf(
+        URDF, fixed=False, filteredLinks=["tip"], withVirtualLinks=False
+    )
     yaml = rbdyn.parsers.from_yaml(YAML)
     assert urdf.name == b"test" and yaml.name == b"test"
     assert len(urdf.visual) == 1
@@ -261,7 +271,9 @@ def test_parser_objects_strings_files_options_and_errors(tmp_path):
     visual = next(iter(urdf.visual.values()))[0]
     assert visual.geometry.type == rbdyn.parsers.Geometry.BOX
     assert visual.geometry.data.size.tolist() == [1, 2, 3]
-    assert type(rbdyn.parsers.GeometryBox()) is not type(rbdyn.parsers.GeometryCylinder())
+    assert type(rbdyn.parsers.GeometryBox()) is not type(
+        rbdyn.parsers.GeometryCylinder()
+    )
     mesh = rbdyn.parsers.GeometryMesh()
     mesh.filename = "mesh.dae"
     mesh.scaleV = np.ones(3)
@@ -330,7 +342,8 @@ def test_pickle_and_subprocess_shutdown():
         assert restored.direction() == joint.direction()
 
     bodies = [
-        rbdyn.Body(sva.RBInertiad(1.0, np.zeros(3), np.eye(3)), f"body{i}") for i in range(7)
+        rbdyn.Body(sva.RBInertiad(1.0, np.zeros(3), np.eye(3)), f"body{i}")
+        for i in range(7)
     ]
     multibody = rbdyn.MultiBody(
         bodies,
@@ -341,8 +354,12 @@ def test_pickle_and_subprocess_shutdown():
         [sva.PTransformd(np.array([0.0, float(i), 0.0])) for i in range(7)],
     )
     restored = pickle.loads(pickle.dumps(multibody))
-    assert [body.name() for body in restored.bodies()] == [body.name() for body in bodies]
-    assert [joint.name() for joint in restored.joints()] == [joint.name() for joint in joints]
+    assert [body.name() for body in restored.bodies()] == [
+        body.name() for body in bodies
+    ]
+    assert [joint.name() for joint in restored.joints()] == [
+        joint.name() for joint in joints
+    ]
     assert list(restored.predecessors()) == list(multibody.predecessors())
     assert list(restored.successors()) == list(multibody.successors())
     assert list(restored.parents()) == list(multibody.parents())
