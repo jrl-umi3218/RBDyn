@@ -8,7 +8,6 @@ set(HEADERS RBDyn/parsers/api.h RBDyn/parsers/common.h RBDyn/parsers/urdf.h
 
 add_library(RBDynParsers ${SOURCES} ${HEADERS})
 add_library(RBDyn::Parsers ALIAS RBDynParsers)
-target_compile_features(RBDynParsers PUBLIC cxx_std_17)
 target_include_directories(
   RBDynParsers
   PUBLIC $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}>
@@ -22,6 +21,7 @@ if(BUILD_SHARED_LIBS)
 else()
   target_compile_definitions(RBDynParsers PUBLIC "-DRBDYN_PARSERS_STATIC")
 endif()
+set_target_properties(RBDynParsers PROPERTIES CXX_STANDARD 11)
 set_target_properties(RBDynParsers PROPERTIES EXPORT_NAME Parsers)
 set_target_properties(RBDynParsers PROPERTIES SOVERSION ${PROJECT_VERSION_MAJOR}
                                               VERSION ${PROJECT_VERSION_FULL})

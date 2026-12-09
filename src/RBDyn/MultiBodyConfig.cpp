@@ -7,8 +7,6 @@
 
 // includes
 // std
-#include <algorithm>
-#include <ranges>
 #include <sstream>
 
 // RBDyn
@@ -62,7 +60,10 @@ std::vector<Eigen::MatrixXd> MultiBodyConfig::python_motionSubspace()
 {
   std::vector<Eigen::MatrixXd> ret(motionSubspace.size());
 
-  std::ranges::copy(motionSubspace, ret.begin());
+  for(std::size_t i = 0; i < ret.size(); ++i)
+  {
+    ret[i] = motionSubspace[i];
+  }
 
   return ret;
 }
@@ -70,7 +71,10 @@ std::vector<Eigen::MatrixXd> MultiBodyConfig::python_motionSubspace()
 void MultiBodyConfig::python_motionSubspace(const std::vector<Eigen::MatrixXd> & v)
 {
   motionSubspace.resize(v.size());
-  std::ranges::copy(v, motionSubspace.begin());
+  for(std::size_t i = 0; i < v.size(); ++i)
+  {
+    motionSubspace[i] = v[i];
+  }
 }
 
 /**
