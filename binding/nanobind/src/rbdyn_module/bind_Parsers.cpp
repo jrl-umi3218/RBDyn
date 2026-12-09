@@ -78,6 +78,10 @@ void bind_Parsers(nb::module_ & root)
   nb::class_<p::Material::Texture>(m, "MaterialTexture")
       .def(nb::init<>())
       .def_rw("filename", &p::Material::Texture::filename);
+  nb::enum_<p::Material::Type>(m, "MaterialType")
+      .value("NONE", p::Material::Type::NONE)
+      .value("COLOR", p::Material::Type::COLOR)
+      .value("TEXTURE", p::Material::Type::TEXTURE);
   nb::class_<p::Material>(m, "Material").def(nb::init<>()).def_rw("type", &p::Material::type);
 
   nb::class_<p::Visual>(m, "Visual")

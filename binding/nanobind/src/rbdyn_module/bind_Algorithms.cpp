@@ -16,6 +16,7 @@
 #include "bind_types.hpp"
 #include <nanobind/eigen/dense.h>
 #include <nanobind/nanobind.h>
+#include <nanobind/stl/string.h>
 #include <nanobind/stl/vector.h>
 
 namespace nb = nanobind;
@@ -38,8 +39,22 @@ void bind_Algorithms(nb::module_ & m)
   auto jac = nb::class_<Jacobian>(m, "Jacobian");
   jac.def(nb::init<>())
       .def(nb::init<const Jacobian &>())
-      .def(nb::init<const MultiBody &, const std::string &, const Eigen::Vector3d &>(), "mb"_a, "bodyName"_a,
-           "point"_a = Eigen::Vector3d::Zero())
+      .def(
+          "__init__",
+          [](Jacobian * self, const MultiBody & mb, const std::string & bodyName, nb::object point)
+          {
+            if(point.is_none())
+            {
+              new(self) Jacobian(mb, bodyName, Eigen::Vector3d::Zero());
+              return;
+            }
+            auto values = nb::cast<nb::sequence>(point);
+            if(nb::len(values) != 3) throw std::invalid_argument("Jacobian point must have exactly 3 elements");
+            Eigen::Vector3d p;
+            for(size_t i = 0; i < 3; ++i) p[static_cast<Eigen::Index>(i)] = nb::cast<double>(values[i]);
+            new(self) Jacobian(mb, bodyName, p);
+          },
+          "mb"_a, "bodyName"_a, "point"_a = nb::none())
       .def("jacobian", nb::overload_cast<const MultiBody &, const MultiBodyConfig &>(&Jacobian::jacobian))
       .def("jacobian",
            nb::overload_cast<const MultiBody &, const MultiBodyConfig &, const sva::PTransformd &>(&Jacobian::jacobian))
