@@ -22,7 +22,7 @@
         };
       in
       {
-        extraDevPyPackages = [ "rbdyn" ];
+        extraPyPackages = [ "rbdyn" ];
 
         overlays = [
           inputs.spacevecalg.overlays.flakoboros
@@ -53,10 +53,13 @@
             ];
             nativeCheckInputs = with pkgs-final; [ python3Packages.pythonImportsCheckHook ];
             pythonImportsCheck = [ "rbdyn" ];
+            pytestFlagsArray = [ "$src/binding/nanobind/tests" ];
             nativeBuildInputs =
               with pkgs-final;
               [
                 python3Packages.python
+                python3Packages.pythonImportsCheckHook
+                python3Packages.pytestCheckHook
                 doxygen
                 graphviz
                 jrl-cmakemodulesv2
