@@ -6,8 +6,8 @@
 
 #include "bind_types.hpp"
 #include <nanobind/eigen/dense.h>
-#include <nanobind/ndarray.h>
 #include <nanobind/nanobind.h>
+#include <nanobind/ndarray.h>
 #include <nanobind/operators.h>
 #include <nanobind/stl/bind_vector.h>
 #include <nanobind/stl/map.h>
@@ -29,11 +29,8 @@ void bind_Core(nb::module_ & m)
 
   auto int_vector = nb::bind_vector<std::vector<int>>(m, "IntVector");
   int_vector.def(
-      "numpy",
-      [](std::vector<int> & self)
-      {
-        return nb::ndarray<nb::numpy, int, nb::ndim<1>>(self.data(), {self.size()}, nb::find(self));
-      },
+      "numpy", [](std::vector<int> & self)
+      { return nb::ndarray<nb::numpy, int, nb::ndim<1>>(self.data(), {self.size()}, nb::find(self)); },
       "Return a zero-copy NumPy view of this vector.");
   nb::bind_vector<std::vector<Body>>(m, "BodyVector");
   nb::bind_vector<std::vector<Joint>>(m, "JointVector");
