@@ -53,7 +53,7 @@ set(
 add_library(RBDyn SHARED)
 target_compile_features(RBDyn PUBLIC cxx_std_17)
 target_sources(RBDyn PRIVATE ${SOURCES})
-jrl_target_headers(RBDyn PUBLIC HEADERS ${HEADERS} BASE_DIRS src/RBDyn)
+jrl_target_headers(RBDyn PUBLIC HEADERS ${HEADERS} BASE_DIRS ${PROJECT_SOURCE_DIR}/src/RBDyn)
 target_include_directories(
   RBDyn
   PUBLIC

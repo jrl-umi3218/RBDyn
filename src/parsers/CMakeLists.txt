@@ -22,7 +22,7 @@ add_library(RBDynParsers SHARED)
 add_library(RBDyn::Parsers ALIAS RBDynParsers)
 target_compile_features(RBDynParsers PUBLIC cxx_std_17)
 target_sources(RBDynParsers PRIVATE ${SOURCES})
-jrl_target_headers(RBDynParsers PUBLIC HEADERS ${HEADERS} BASE_DIRS src/parsers)
+jrl_target_headers(RBDynParsers PUBLIC HEADERS ${HEADERS} BASE_DIRS ${PROJECT_SOURCE_DIR}/src/parsers)
 target_include_directories(
   RBDynParsers
   PUBLIC
