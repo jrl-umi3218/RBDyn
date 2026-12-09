@@ -1,6 +1,7 @@
 #include <RBDyn/MultiBodyConfig.h>
 
 #include "bind_types.hpp"
+#include <nanobind/ndarray.h>
 #include <nanobind/nanobind.h>
 #include <nanobind/stl/bind_vector.h>
 #include <nanobind/stl/string.h>
@@ -10,7 +11,14 @@ namespace nb = nanobind;
 void bind_MultiBodyConfig(nb::module_ & rbdyn)
 {
   // Make std::vector<std::vector<double>> availble as a read-write vector
-  nb::bind_vector<std::vector<double>>(rbdyn, "GeneralizedCoordinate");
+  auto generalized_coordinate = nb::bind_vector<std::vector<double>>(rbdyn, "GeneralizedCoordinate");
+  generalized_coordinate.def(
+      "numpy",
+      [](std::vector<double> & self)
+      {
+        return nb::ndarray<nb::numpy, double, nb::ndim<1>>(self.data(), {self.size()}, nb::find(self));
+      },
+      "Return a zero-copy NumPy view of this vector.");
   nb::class_<std::vector<std::vector<double>>>(rbdyn, "GeneralizedCoordinatesVector")
       .def(nb::init<>())
       .def("__len__", [](const std::vector<std::vector<double>> & self) { return self.size(); })

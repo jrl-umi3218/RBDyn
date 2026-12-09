@@ -26,13 +26,15 @@ URDF = """\
 
 
 def run_example(name, *args, cwd=None):
-    return subprocess.run(
+    result = subprocess.run(
         [sys.executable, str(EXAMPLES / name), *map(str, args)],
         cwd=cwd,
-        check=True,
+        check=False,
         capture_output=True,
         text=True,
     )
+    assert result.returncode == 0, result.stderr
+    return result
 
 
 def test_basic_and_kinematics_examples():
@@ -43,6 +45,13 @@ def test_basic_and_kinematics_examples():
     dynamics = run_example("kinematics_dynamics.py")
     assert "tip Jacobian shape: (6, 1)" in dynamics.stdout
     assert "center of mass:" in dynamics.stdout
+    assert "joint view shares storage: True" in dynamics.stdout
+
+
+def test_numpy_coordinates_example():
+    result = run_example("numpy_coordinates.py")
+    assert "initially within limits: True" in result.stdout
+    assert "write-back matches NumPy result: True" in result.stdout
 
 
 def test_urdf_inspector_from_arbitrary_working_directory(tmp_path):

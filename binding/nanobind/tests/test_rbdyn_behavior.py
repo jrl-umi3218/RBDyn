@@ -169,6 +169,26 @@ def test_multibody_config_mutability_and_lifetime(parsed):
     assert row[0] == 0.25
 
 
+def test_numeric_vectors_expose_zero_copy_numpy_views(parsed):
+    mbc = rbdyn.MultiBodyConfig(parsed.mb)
+    mbc.q[1][0] = 0.25
+    q_view = mbc.q[1].numpy()
+    assert isinstance(q_view, np.ndarray)
+    assert q_view.dtype == np.float64
+    assert q_view.shape == (1,)
+    q_view[0] = 0.5
+    assert mbc.q[1][0] == 0.5
+
+    predecessors = parsed.mb.predecessors()
+    topology_view = predecessors.numpy()
+    assert topology_view.dtype == np.int32
+    topology_view[0] = -7
+    assert predecessors[0] == -7
+
+    del q_view, topology_view, predecessors, mbc
+    gc.collect()
+
+
 def test_config_converter_and_vector_helpers(parsed):
     mb, mbc = parsed.mb, parsed.mbc
     converter = rbdyn.ConfigConverter(mb, mb)
@@ -179,6 +199,9 @@ def test_config_converter_and_vector_helpers(parsed):
     assert np.asarray(rbdyn.inertiaToVector(mb.body(0).inertia())).shape == (10,)
     assert np.asarray(rbdyn.multiBodyToInertialVector(mb)).shape == (20,)
     vector = rbdyn.paramToVector(mb, mbc.q)
+    assert isinstance(vector, np.ndarray)
+    assert vector.dtype == np.float64
+    assert vector.flags.c_contiguous
     output = np.empty(1)
     assert rbdyn.paramToVector(mbc.q, output) is None
     assert np.allclose(output, vector)
