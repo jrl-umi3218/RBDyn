@@ -20,7 +20,8 @@ if(NOT DEFINED BUILD_SHARED_LIBS)
 endif()
 
 include(cmake/get-jrl-cmakemodules.cmake)
-jrl_option(NANOBIND_BINDINGS "Build nanobind bindings" OFF)
+jrl_option(PYTHON_BINDING "Legacy cython bindings" OFF)
+jrl_option(NANOBIND_BINDINGS "Build nanobind bindings" ON)
 jrl_option(
   NANOBIND_DOCUMENTATION
   "Build nanobind documentation"

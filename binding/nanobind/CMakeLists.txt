@@ -1,6 +1,6 @@
 message(STATUS "[${PROJECT_NAME}] Building nanobind Python bindings")
 jrl_find_python(3.8 REQUIRED COMPONENTS Interpreter Development.Module)
-jrl_find_nanobind(2.5.0 CONFIG QUIET)
+jrl_find_nanobind(CONFIG QUIET)
 jrl_find_package(nanoeigenpy CONFIG REQUIRED)
 
 if(nanobind_ROOT AND NOT nanobind_FOUND)
