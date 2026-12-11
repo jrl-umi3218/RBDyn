@@ -79,7 +79,7 @@
               ]
               ++ drv-prev.propagatedBuildInputs;
             # XXX: Without this fixupPhase fails due to RPATHS references to /build/
-            preFixup = ''
+            preFixup = lib.optionalString (!pkgs-final.stdenv.hostPlatform.isDarwin) ''
               patchelf --shrink-rpath --allowed-rpath-prefixes "$NIX_STORE" $out/${pkgs-final.python3Packages.python.sitePackages}/rbdyn/_rbdyn.*.so
             '';
           };
