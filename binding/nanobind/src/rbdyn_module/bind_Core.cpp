@@ -19,6 +19,34 @@
 namespace nb = nanobind;
 using namespace nb::literals;
 
+namespace
+{
+template<typename T>
+void bind_legacy_vector(nb::module_ & m, const char * name)
+{
+  auto binding = nb::bind_vector<std::vector<T>>(m, name);
+  binding.def("__init__",
+              [](std::vector<T> * self, nb::args args)
+              {
+                new(self) std::vector<T>();
+                for(nb::handle arg : args)
+                {
+                  if(args.size() == 1 && (PySequence_Check(arg.ptr()) || PyIter_Check(arg.ptr())))
+                  {
+                    for(nb::handle item : nb::iter(arg))
+                    {
+                      self->push_back(nb::cast<T>(item));
+                    }
+                  }
+                  else
+                  {
+                    self->push_back(nb::cast<T>(arg));
+                  }
+                }
+              });
+}
+} // namespace
+
 void bind_Core(nb::module_ & m)
 {
   using Body = rbd::Body;
@@ -27,13 +55,15 @@ void bind_Core(nb::module_ & m)
   using MBC = rbd::MultiBodyConfig;
   using MBG = rbd::MultiBodyGraph;
 
+  m.def("copy_reg_pickle", []() {});
+
   auto int_vector = nb::bind_vector<std::vector<int>>(m, "IntVector");
   int_vector.def(
       "numpy", [](std::vector<int> & self)
       { return nb::ndarray<nb::numpy, int, nb::ndim<1>>(self.data(), {self.size()}, nb::find(self)); },
       "Return a zero-copy NumPy view of this vector.");
-  nb::bind_vector<std::vector<Body>>(m, "BodyVector");
-  nb::bind_vector<std::vector<Joint>>(m, "JointVector");
+  bind_legacy_vector<Body>(m, "BodyVector");
+  bind_legacy_vector<Joint>(m, "JointVector");
   nb::bind_vector<std::vector<sva::ForceVecd>>(m, "ForceVecVector");
   nb::bind_vector<std::vector<sva::MotionVecd>>(m, "MotionVecVector");
   nb::bind_vector<std::vector<sva::PTransformd>>(m, "PTransformVector");
@@ -212,6 +242,7 @@ void bind_Core(nb::module_ & m)
              return nb::make_tuple(nb::module_::import_("rbdyn").attr("MultiBody"),
                                    nb::make_tuple(bodies, joints, predecessors, successors, parents, transforms));
            });
+  bind_legacy_vector<MultiBody>(m, "MultiBodyVector");
 
   auto mbc = nb::class_<MBC>(m, "MultiBodyConfig");
   mbc.def(nb::init<>())
@@ -234,6 +265,7 @@ void bind_Core(nb::module_ & m)
       .def_rw("bodyVelB", &MBC::bodyVelB)
       .def_rw("bodyAccB", &MBC::bodyAccB)
       .def_rw("gravity", &MBC::gravity);
+  bind_legacy_vector<MBC>(m, "MultiBodyConfigVector");
 
   auto mbg = nb::class_<MBG>(m, "MultiBodyGraph");
   mbg.def(nb::init<const std::string &>(), "rootName"_a = "Root")

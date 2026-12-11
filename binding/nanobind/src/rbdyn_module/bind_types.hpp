@@ -1,6 +1,7 @@
 #pragma once
 
 #include <RBDyn/Body.h>
+#include <RBDyn/Jacobian.h>
 #include <RBDyn/Joint.h>
 #include <RBDyn/MultiBodyConfig.h>
 
@@ -19,3 +20,6 @@ NB_MAKE_OPAQUE(std::vector<sva::ForceVecd>);
 NB_MAKE_OPAQUE(std::vector<sva::MotionVecd>);
 NB_MAKE_OPAQUE(std::vector<sva::PTransformd>);
 NB_MAKE_OPAQUE(std::vector<Eigen::MatrixXd>);
+NB_MAKE_OPAQUE(std::vector<rbd::MultiBody>);
+NB_MAKE_OPAQUE(std::vector<rbd::MultiBodyConfig>);
+NB_MAKE_OPAQUE(std::vector<rbd::Block>);

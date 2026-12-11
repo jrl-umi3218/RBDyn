@@ -22,7 +22,13 @@
         };
       in
       {
-        extraPyPackages = [ "rbdyn" ];
+        extraPyPackages = [
+          "rbdyn"
+          "numpy"
+          "nanoeigenpy"
+          "nanobind"
+          "pytest"
+        ];
 
         overlays = [
           inputs.spacevecalg.overlays.flakoboros
@@ -74,6 +80,7 @@
             propagatedBuildInputs =
               with pkgs-final;
               [
+                python3Packages.numpy
                 python3Packages.nanoeigenpy
                 python3Packages.nanobind
               ]

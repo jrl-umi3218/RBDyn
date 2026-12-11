@@ -8,9 +8,53 @@
 #include <nanobind/stl/map.h>
 #include <nanobind/stl/string.h>
 #include <nanobind/stl/vector.h>
+#include <type_traits>
 
 namespace nb = nanobind;
 using namespace nb::literals;
+
+namespace
+{
+struct GeometryEqual : boost::static_visitor<bool>
+{
+  template<typename A, typename B>
+  bool operator()(const A &, const B &) const
+  {
+    return false;
+  }
+
+  bool operator()(const rbd::parsers::Geometry::Mesh & a, const rbd::parsers::Geometry::Mesh & b) const
+  {
+    return a.filename == b.filename && a.scaleV == b.scaleV;
+  }
+
+  bool operator()(const rbd::parsers::Geometry::Box & a, const rbd::parsers::Geometry::Box & b) const
+  {
+    return a.size == b.size;
+  }
+
+  bool operator()(const rbd::parsers::Geometry::Cylinder & a, const rbd::parsers::Geometry::Cylinder & b) const
+  {
+    return a.radius == b.radius && a.length == b.length;
+  }
+
+  bool operator()(const rbd::parsers::Geometry::Sphere & a, const rbd::parsers::Geometry::Sphere & b) const
+  {
+    return a.radius == b.radius;
+  }
+
+  bool operator()(const rbd::parsers::Geometry::Superellipsoid & a,
+                  const rbd::parsers::Geometry::Superellipsoid & b) const
+  {
+    return a.size == b.size && a.epsilon1 == b.epsilon1 && a.epsilon2 == b.epsilon2;
+  }
+};
+
+bool geometry_equal(const rbd::parsers::Geometry & a, const rbd::parsers::Geometry & b)
+{
+  return a.type == b.type && boost::apply_visitor(GeometryEqual{}, a.data, b.data);
+}
+} // namespace
 
 void bind_Parsers(nb::module_ & root)
 {
@@ -48,7 +92,9 @@ void bind_Parsers(nb::module_ & root)
   sup.def(nb::init<>())
       .def_rw("size", &p::Geometry::Superellipsoid::size)
       .def_rw("epsilon1", &p::Geometry::Superellipsoid::epsilon1)
-      .def_rw("epsilon2", &p::Geometry::Superellipsoid::epsilon2);
+      .def_rw("epsilon2", &p::Geometry::Superellipsoid::epsilon2)
+      .def("__eq__", [](const p::Geometry::Superellipsoid & a, const p::Geometry::Superellipsoid & b)
+           { return a.size == b.size && a.epsilon1 == b.epsilon1 && a.epsilon2 == b.epsilon2; });
 
   nb::enum_<p::Geometry::Type>(m, "GeometryType")
       .value("BOX", p::Geometry::BOX)
@@ -61,7 +107,15 @@ void bind_Parsers(nb::module_ & root)
   geom.def(nb::init<>())
       .def_rw("type", &p::Geometry::type)
       .def_prop_ro("data", [](const p::Geometry & g) -> nb::object
-                   { return boost::apply_visitor([](const auto & x) { return nb::cast(x); }, g.data); });
+                   { return boost::apply_visitor([](const auto & x) { return nb::cast(x); }, g.data); })
+      .def("__eq__",
+           [](const p::Geometry & a, const p::Geometry & b)
+           {
+             if(a.type != b.type) return false;
+             nb::object lhs = boost::apply_visitor([](const auto & x) { return nb::cast(x); }, a.data);
+             nb::object rhs = boost::apply_visitor([](const auto & x) { return nb::cast(x); }, b.data);
+             return PyObject_RichCompareBool(lhs.ptr(), rhs.ptr(), Py_EQ) == 1;
+           });
   geom.attr("BOX") = nb::cast(p::Geometry::BOX);
   geom.attr("CYLINDER") = nb::cast(p::Geometry::CYLINDER);
   geom.attr("SPHERE") = nb::cast(p::Geometry::SPHERE);
@@ -89,7 +143,9 @@ void bind_Parsers(nb::module_ & root)
       .def_rw("name", &p::Visual::name)
       .def_rw("origin", &p::Visual::origin)
       .def_rw("geometry", &p::Visual::geometry)
-      .def_rw("material", &p::Visual::material);
+      .def_rw("material", &p::Visual::material)
+      .def("__eq__", [](const p::Visual & a, const p::Visual & b)
+           { return a.name == b.name && a.origin == b.origin && geometry_equal(a.geometry, b.geometry); });
 
   auto result = nb::class_<p::ParserResult>(m, "ParserResult");
   result.def(nb::init<>())

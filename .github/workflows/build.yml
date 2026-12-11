@@ -48,8 +48,8 @@ jobs:
               ref: 11.0.0
             - path: jbeder/yaml-cpp
               ref: yaml-cpp-0.9.0
-        macos-options: -DPYTHON_BINDING:BOOL=OFF
-        windows-options: -DPYTHON_BINDING:BOOL=OFF
+        macos-options: -DPYTHON_BINDING:BOOL=OFF -DNANOBIND_BINDINGS:BOOL=OFF
+        windows-options: -DPYTHON_BINDING:BOOL=OFF -DNANOBIND_BINDINGS:BOOL=OFF
         github: |
           - path: jrl-umi3218/Eigen3ToPython
           - path: jrl-umi3218/SpaceVecAlg
@@ -58,8 +58,8 @@ jobs:
       with:
         compiler: ${{ matrix.compiler }}
         build-type: ${{ matrix.build-type }}
-        macos-options: -DPYTHON_BINDING:BOOL=OFF
-        windows-options: -DPYTHON_BINDING:BOOL=OFF
+        macos-options: -DPYTHON_BINDING:BOOL=OFF -DNANOBIND_BINDINGS:BOOL=OFF
+        windows-options: -DPYTHON_BINDING:BOOL=OFF -DNANOBIND_BINDINGS:BOOL=OFF
     - name: Upload documentation
       # Only run on master branch and for one configuration
       if: matrix.os == 'ubuntu-24.04' && matrix.build-type == 'RelWithDebInfo' && matrix.compiler == 'gcc' && github.ref == 'refs/heads/master'

@@ -274,6 +274,57 @@ def test_kinematics_jacobian_dynamics_com_momentum_zmp_idim(parsed):
     rbdyn.eulerIntegration(mb, mbc, 0.01)
 
 
+def test_extended_cpp_api_bindings(parsed):
+    mb, mbc = parsed.mb, parsed.mbc
+
+    assert rbdyn.imagePointJacobian(np.array([0.1, 0.2]), 1.0).shape == (2, 6)
+    assert rbdyn.imagePointJacobian(np.array([0.1, 0.2, 1.0])).shape == (2, 6)
+    assert rbdyn.imagePointJacobianDot(
+        np.array([0.1, 0.2]), np.zeros(2), 1.0, 0.0
+    ).shape == (2, 6)
+    assert rbdyn.poseJacobian(np.eye(3)).shape == (6, 6)
+    assert rbdyn.depthDotJacobian(np.zeros(2), 1.0).shape == (6,)
+    angle, axis = rbdyn.getAngleAxis(np.eye(3))
+    assert angle == 0.0 and axis.shape == (3,)
+    assert rbdyn.getSkewSym(np.ones(3)).shape == (3, 3)
+
+    quaternion, warning = rbdyn.SO3Integration(
+        sva.Quaternion(np.array([1.0, 0.0, 0.0, 0.0])),
+        np.zeros(3),
+        np.zeros(3),
+        0.01,
+    )
+    assert isinstance(quaternion, sva.Quaternion) and isinstance(warning, bool)
+    assert len(rbdyn.jointIntegration(rbdyn.Joint.Rev, [0.0], [0.0], 0.01)) == 1
+    rbdyn.sIntegration(mb, mbc, 0.01)
+
+    forward = rbdyn.ForwardDynamics(mb)
+    forward.computeHIr(mb)
+    assert forward.HIr().shape == (mb.nrDof(), mb.nrDof())
+
+    jac = rbdyn.Jacobian(mb, "tip", "base", np.zeros(3))
+    jacobian = jac.jacobian(mb, mbc)
+    expanded = jac.expand(mb, jacobian)
+    assert expanded.size > 0
+    blocks = jac.compactPath(mb)
+    assert all(isinstance(block, rbdyn.Block) for block in blocks)
+    result = np.zeros_like(expanded)
+    jac.expandAdd(mb, jacobian, result)
+    jac.addFullJacobian(mb, jacobian, result)
+
+    com = rbdyn.CoMJacobian(mb)
+    com.jacobian(mb, mbc)
+    com.jacobianDot(mb, mbc)
+    assert com.jacobian().shape == (3, mb.nrDof())
+    assert com.jacobianDot().shape == (3, mb.nrDof())
+
+    inertia = mb.body(0).inertia()
+    assert np.allclose(
+        rbdyn.inertiaToVector(rbdyn.vectorToInertia(rbdyn.inertiaToVector(inertia))),
+        rbdyn.inertiaToVector(inertia),
+    )
+
+
 def test_parser_objects_strings_files_options_and_errors(tmp_path):
     urdf = rbdyn.parsers.from_urdf(URDF)
     filtered = rbdyn.parsers.from_urdf(
