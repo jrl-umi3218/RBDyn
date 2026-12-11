@@ -55,6 +55,7 @@ project(
   DESCRIPTION
     "RBDyn provides a set of classes and functions to model the dynamics of rigid body systems."
 )
+list(APPEND CMAKE_MODULE_PATH "${PROJECT_SOURCE_DIR}/CMakeModules")
 # Configure default binary and install directories, build type, etc.
 jrl_configure_defaults()
 
@@ -68,7 +69,7 @@ if(BUILD_RBDYN_PARSERS)
     set(YAML_CPP_TARGET yaml-cpp)
   endif()
 
-  jrl_find_package(tinyxml2 CONFIG REQUIRED)
+  jrl_find_package(tinyxml2 REQUIRED)
 
   # Note: technically we don't need filesystem but it is likely to be here and
   # CMake <= 3.5.0 needs at least one component to define Boost::boost
