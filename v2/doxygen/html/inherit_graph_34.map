@@ -1,7 +1,7 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" title=" " alt="" coords="5,48,139,76"/>
-<area shape="rect" id="Node000001" href="$classtest__rbdyn__parsers_1_1TestRBDynParsers.html" title=" " alt="" coords="187,5,406,50"/>
-<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="154,47,189,44,184,46,155,52"/>
-<area shape="rect" id="Node000002" href="$classtest__rbdyn__pickle_1_1TestRBDynPickle.html" title=" " alt="" coords="191,75,402,119"/>
-<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="154,72,193,80,188,81,154,78"/>
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,46,130,72"/>
+<area shape="rect" id="Node000001" href="$classtest__rbdyn__parsers_1_1_test_r_b_dyn_parsers.html" title=" " alt="" coords="178,5,382,46"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="144,44,180,41,175,43,146,49"/>
+<area shape="rect" id="Node000002" href="$classtest__rbdyn__pickle_1_1_test_r_b_dyn_pickle.html" title=" " alt="" coords="182,71,378,111"/>
+<area shape="poly" id="edge2_Node000000_Node000002" title=" " alt="" coords="145,68,184,76,179,77,145,73"/>
 </map>
