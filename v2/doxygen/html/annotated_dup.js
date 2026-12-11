@@ -2,37 +2,37 @@ var annotated_dup =
 [
     [ "rbd", "namespacerbd.html", [
       [ "parsers", null, [
-        [ "Geometry", "structrbd_1_1parsers_1_1_geometry.html", "structrbd_1_1parsers_1_1_geometry" ],
-        [ "Limits", "structrbd_1_1parsers_1_1_limits.html", null ],
-        [ "Material", "structrbd_1_1parsers_1_1_material.html", "structrbd_1_1parsers_1_1_material" ],
-        [ "ParserParameters", "structrbd_1_1parsers_1_1_parser_parameters.html", "structrbd_1_1parsers_1_1_parser_parameters" ],
-        [ "ParserResult", "structrbd_1_1parsers_1_1_parser_result.html", null ],
-        [ "RBDynFromYAML", "classrbd_1_1parsers_1_1_r_b_dyn_from_y_a_m_l.html", null ],
-        [ "Visual", "structrbd_1_1parsers_1_1_visual.html", null ]
+        [ "Geometry", "structrbd_1_1parsers_1_1Geometry.html", "structrbd_1_1parsers_1_1Geometry" ],
+        [ "Limits", "structrbd_1_1parsers_1_1Limits.html", null ],
+        [ "Material", "structrbd_1_1parsers_1_1Material.html", "structrbd_1_1parsers_1_1Material" ],
+        [ "ParserParameters", "structrbd_1_1parsers_1_1ParserParameters.html", "structrbd_1_1parsers_1_1ParserParameters" ],
+        [ "ParserResult", "structrbd_1_1parsers_1_1ParserResult.html", null ],
+        [ "RBDynFromYAML", "classrbd_1_1parsers_1_1RBDynFromYAML.html", null ],
+        [ "Visual", "structrbd_1_1parsers_1_1Visual.html", null ]
       ] ],
-      [ "Block", "structrbd_1_1_block.html", "structrbd_1_1_block" ],
-      [ "Body", "classrbd_1_1_body.html", "classrbd_1_1_body" ],
-      [ "CentroidalMomentumMatrix", "classrbd_1_1_centroidal_momentum_matrix.html", "classrbd_1_1_centroidal_momentum_matrix" ],
-      [ "CoMJacobian", "classrbd_1_1_co_m_jacobian.html", "classrbd_1_1_co_m_jacobian" ],
-      [ "CoMJacobianDummy", "classrbd_1_1_co_m_jacobian_dummy.html", "classrbd_1_1_co_m_jacobian_dummy" ],
-      [ "ConfigConverter", "classrbd_1_1_config_converter.html", "classrbd_1_1_config_converter" ],
-      [ "Coriolis", "classrbd_1_1_coriolis.html", "classrbd_1_1_coriolis" ],
-      [ "ForwardDynamics", "classrbd_1_1_forward_dynamics.html", "classrbd_1_1_forward_dynamics" ],
-      [ "IDIM", "classrbd_1_1_i_d_i_m.html", "classrbd_1_1_i_d_i_m" ],
-      [ "InverseDynamics", "classrbd_1_1_inverse_dynamics.html", "classrbd_1_1_inverse_dynamics" ],
-      [ "InverseKinematics", "classrbd_1_1_inverse_kinematics.html", "classrbd_1_1_inverse_kinematics" ],
-      [ "InverseStatics", "classrbd_1_1_inverse_statics.html", "classrbd_1_1_inverse_statics" ],
-      [ "Jacobian", "classrbd_1_1_jacobian.html", "classrbd_1_1_jacobian" ],
-      [ "Joint", "classrbd_1_1_joint.html", "classrbd_1_1_joint" ],
-      [ "MultiBody", "classrbd_1_1_multi_body.html", "classrbd_1_1_multi_body" ],
-      [ "MultiBodyConfig", "structrbd_1_1_multi_body_config.html", "structrbd_1_1_multi_body_config" ],
-      [ "MultiBodyGraph", "classrbd_1_1_multi_body_graph.html", "classrbd_1_1_multi_body_graph" ],
-      [ "TestSuiteConfiguration", "structrbd_1_1_test_suite_configuration.html", null ]
+      [ "Block", "structrbd_1_1Block.html", "structrbd_1_1Block" ],
+      [ "Body", "classrbd_1_1Body.html", "classrbd_1_1Body" ],
+      [ "CentroidalMomentumMatrix", "classrbd_1_1CentroidalMomentumMatrix.html", "classrbd_1_1CentroidalMomentumMatrix" ],
+      [ "CoMJacobian", "classrbd_1_1CoMJacobian.html", "classrbd_1_1CoMJacobian" ],
+      [ "CoMJacobianDummy", "classrbd_1_1CoMJacobianDummy.html", "classrbd_1_1CoMJacobianDummy" ],
+      [ "ConfigConverter", "classrbd_1_1ConfigConverter.html", "classrbd_1_1ConfigConverter" ],
+      [ "Coriolis", "classrbd_1_1Coriolis.html", "classrbd_1_1Coriolis" ],
+      [ "ForwardDynamics", "classrbd_1_1ForwardDynamics.html", "classrbd_1_1ForwardDynamics" ],
+      [ "IDIM", "classrbd_1_1IDIM.html", "classrbd_1_1IDIM" ],
+      [ "InverseDynamics", "classrbd_1_1InverseDynamics.html", "classrbd_1_1InverseDynamics" ],
+      [ "InverseKinematics", "classrbd_1_1InverseKinematics.html", "classrbd_1_1InverseKinematics" ],
+      [ "InverseStatics", "classrbd_1_1InverseStatics.html", "classrbd_1_1InverseStatics" ],
+      [ "Jacobian", "classrbd_1_1Jacobian.html", "classrbd_1_1Jacobian" ],
+      [ "Joint", "classrbd_1_1Joint.html", "classrbd_1_1Joint" ],
+      [ "MultiBody", "classrbd_1_1MultiBody.html", "classrbd_1_1MultiBody" ],
+      [ "MultiBodyConfig", "structrbd_1_1MultiBodyConfig.html", "structrbd_1_1MultiBodyConfig" ],
+      [ "MultiBodyGraph", "classrbd_1_1MultiBodyGraph.html", "classrbd_1_1MultiBodyGraph" ],
+      [ "TestSuiteConfiguration", "structrbd_1_1TestSuiteConfiguration.html", null ]
     ] ],
     [ "test_rbdyn_parsers", null, [
-      [ "TestRBDynParsers", "classtest__rbdyn__parsers_1_1_test_r_b_dyn_parsers.html", null ]
+      [ "TestRBDynParsers", "classtest__rbdyn__parsers_1_1TestRBDynParsers.html", null ]
     ] ],
     [ "test_rbdyn_pickle", null, [
-      [ "TestRBDynPickle", "classtest__rbdyn__pickle_1_1_test_r_b_dyn_pickle.html", null ]
+      [ "TestRBDynPickle", "classtest__rbdyn__pickle_1_1TestRBDynPickle.html", null ]
     ] ]
 ];
