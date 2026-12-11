@@ -1,0 +1,7 @@
+<map id="rbd::parsers::Visual" name="rbd::parsers::Visual">
+<area shape="rect" id="Node000001" title=" " alt="" coords="102,102,237,128"/>
+<area shape="rect" id="Node000002" href="$structrbd_1_1parsers_1_1_geometry.html" title=" " alt="" coords="5,5,161,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,40,161,101,156,102,103,45"/>
+<area shape="rect" id="Node000003" href="$structrbd_1_1parsers_1_1_material.html" title=" " alt="" coords="184,5,328,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="238,42,206,80,183,104,180,100,202,76,234,44"/>
+</map>
