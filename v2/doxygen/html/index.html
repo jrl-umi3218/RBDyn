@@ -119,7 +119,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
   <div class="headertitle"><div class="title">RBDyn </div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="md__r_e_a_d_m_e"></a></p>
+<div class="textblock"><p><a class="anchor" id="md_README"></a></p>
 <p><a href="https://opensource.org/licenses/BSD-2-Clause"><img src="https://img.shields.io/badge/License-BSD%202--Clause-green.svg" alt="License" style="pointer-events: none;" class="inline"/></a> <a href="https://cloudsmith.com"><img src="https://img.shields.io/badge/OSS%20hosting%20by-cloudsmith-blue?logo=cloudsmith" alt="Hosted By: Cloudsmith" class="inline"/></a> <a href="https://github.com/jrl-umi3218/RBDyn/actions?query=workflow%3A%22CI+of+RBDyn%22"><img src="https://github.com/jrl-umi3218/RBDyn/workflows/CI%20of%20RBDyn/badge.svg?branch=master" alt="CI" style="pointer-events: none;" class="inline"/></a> <a href="http://jrl-umi3218.github.io/RBDyn/doxygen/HEAD/index.html"><img src="https://img.shields.io/badge/doxygen-online-brightgreen?logo=read-the-docs&amp;style=flat" alt="Documentation" class="inline"/></a></p>
 <p>RBDyn provides a set of classes and functions to model the dynamics of rigid body systems.</p>
 <p>This implementation is based on <a href="http://www.springer.com/fr/book/9780387743141">Roy Featherstone Rigid Body Dynamics Algorithms book</a> and other state of the art publications.</p>
@@ -171,8 +171,8 @@ Dependencies</h2>
 </ul>
 <p>For Python bindings:</p>
 <ul>
-<li><a href="cython.readthedocs.io">Cython</a> &gt;= 0.20</li>
-<li><a href="https://github.com/jrl-umi3218/Eigen3ToPython">Eigen3ToPython</a> (to use the python binding)</li>
+<li><a href="https://nanobind.readthedocs.io/">nanobind</a> &gt;= 2.5</li>
+<li><a href="https://github.com/jrl-umi3218/nanoeigenpy">nanoeigenpy</a></li>
 </ul>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
 Building</h2>
@@ -184,12 +184,10 @@ Building</h2>
 <div class="line">make &amp;&amp; make intall</div>
 </div><!-- fragment --><h3 class="doxsection"><a class="anchor" id="autotoc_md10"></a>
 CMake options</h3>
-<p>By default, the build will use the <span class="tt">python</span> and <span class="tt">pip</span> command to install the bindings for the default system version (this behaviour can be used to build the bindings in a given virtualenv). The following options allow to control this behaviour:</p>
+<p>By default, the build enables the nanobind bindings for the default system Python version. The following options control this behaviour:</p>
 <ul>
-<li><span class="tt">PYTHON_BINDING</span> Build the python binding (ON/OFF, default: ON)</li>
-<li><span class="tt">PYTHON_BINDING_FORCE_PYTHON2</span>: use <span class="tt">python2</span> and <span class="tt">pip2</span> instead of <span class="tt">python</span> and <span class="tt">pip</span></li>
-<li><span class="tt">PYTHON_BINDING_FORCE_PYTHON3</span>: use <span class="tt">python3</span> and <span class="tt">pip3</span> instead of <span class="tt">python</span> and <span class="tt">pip</span></li>
-<li><span class="tt">PYTHON_BINDING_BUILD_PYTHON2_AND_PYTHON3</span>: builds two sets of bindings one with <span class="tt">python2</span> and <span class="tt">pip2</span>, the other with <span class="tt">python3</span> and <span class="tt">pip3</span></li>
+<li><span class="tt">PYTHON_BINDING</span> Build the nanobind Python bindings (ON/OFF, default: ON)</li>
+<li><span class="tt">PYTHON_DOCUMENTATION</span> Build the Python binding documentation (ON/OFF, default: OFF)</li>
 <li><span class="tt">BUILD_TESTING</span> Enable unit tests building (ON/OFF, default: ON)</li>
 </ul>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md11"></a>
