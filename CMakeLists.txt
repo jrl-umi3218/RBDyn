@@ -20,14 +20,13 @@ if(NOT DEFINED BUILD_SHARED_LIBS)
 endif()
 
 include(cmake/get-jrl-cmakemodules.cmake)
-jrl_option(PYTHON_BINDING "Legacy cython bindings" OFF)
-jrl_option(NANOBIND_BINDINGS "Build nanobind bindings" ON)
+jrl_option(PYTHON_BINDING "Build nanobind Python bindings" ON)
 jrl_option(
-  NANOBIND_DOCUMENTATION
-  "Build nanobind documentation"
+  PYTHON_DOCUMENTATION
+  "Build Python binding documentation"
   OFF
   CONDITION
-  NANOBIND_BINDINGS
+  PYTHON_BINDING
   FALLBACK
   OFF
 )
@@ -103,15 +102,11 @@ if(BUILD_DOCUMENTATION)
   endif()
 endif()
 
-if(NANOBIND_BINDINGS)
-  if(NANOBIND_DOCUMENTATION)
+if(PYTHON_BINDING)
+  if(PYTHON_DOCUMENTATION)
     include(cmake/get-sphinx-cmake.cmake)
   endif()
   add_subdirectory(binding/nanobind)
-endif()
-
-if(PYTHON_BINDING)
-  add_subdirectory(binding/python)
 endif()
 
 # Export the package files (headers, targets, config files, etc.)

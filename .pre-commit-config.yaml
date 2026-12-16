@@ -1,9 +1,5 @@
 ci:
   autoupdate_schedule: quarterly
-exclude: |
-  (?x)^(
-    binding/python/.*|
-  )$
 repos:
   - repo: https://github.com/BlankSpruce/gersemi
     rev: 0.26.1

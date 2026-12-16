@@ -35,12 +35,12 @@ jobs:
         compiler: ${{ matrix.compiler }}
         build-type: ${{ matrix.build-type }}
         ubuntu: |
-          apt: cython cython3 python-numpy python3-numpy python-pytest python3-pytest python-coverage python3-coverage python-setuptools python3-setuptools libeigen3-dev doxygen doxygen-latex libboost-all-dev libtinyxml2-dev libyaml-cpp-dev
+          apt: python3-numpy python3-pytest python3-coverage python3-setuptools libeigen3-dev doxygen doxygen-latex libboost-all-dev libtinyxml2-dev libyaml-cpp-dev
         macos: |
           brew: eigen boost tinyxml2 yaml-cpp gcc
-          pip: Cython coverage numpy pytest
+          pip: coverage numpy pytest
         windows: |
-          pip: Cython coverage numpy pytest
+          pip: coverage numpy pytest
           github:
             - path: eigen-mirror/eigen
               ref: 3.4.1
@@ -48,18 +48,18 @@ jobs:
               ref: 11.0.0
             - path: jbeder/yaml-cpp
               ref: yaml-cpp-0.9.0
-        macos-options: -DPYTHON_BINDING:BOOL=OFF -DNANOBIND_BINDINGS:BOOL=OFF
-        windows-options: -DPYTHON_BINDING:BOOL=OFF -DNANOBIND_BINDINGS:BOOL=OFF
+        macos-options: -DPYTHON_BINDING:BOOL=OFF
+        windows-options: -DPYTHON_BINDING:BOOL=OFF
         github: |
-          - path: jrl-umi3218/Eigen3ToPython
+          - path: jrl-umi3218/nanoeigenpy
           - path: jrl-umi3218/SpaceVecAlg
     - name: Build and test
       uses: jrl-umi3218/github-actions/build-cmake-project@master
       with:
         compiler: ${{ matrix.compiler }}
         build-type: ${{ matrix.build-type }}
-        macos-options: -DPYTHON_BINDING:BOOL=OFF -DNANOBIND_BINDINGS:BOOL=OFF
-        windows-options: -DPYTHON_BINDING:BOOL=OFF -DNANOBIND_BINDINGS:BOOL=OFF
+        macos-options: -DPYTHON_BINDING:BOOL=OFF
+        windows-options: -DPYTHON_BINDING:BOOL=OFF
     - name: Upload documentation
       # Only run on master branch and for one configuration
       if: matrix.os == 'ubuntu-24.04' && matrix.build-type == 'RelWithDebInfo' && matrix.compiler == 'gcc' && github.ref == 'refs/heads/master'

@@ -80,8 +80,8 @@ To compile you need the following tools:
 
 For Python bindings:
 
- * [Cython](cython.readthedocs.io) >= 0.20
- * [Eigen3ToPython](https://github.com/jrl-umi3218/Eigen3ToPython) (to use the python binding)
+ * [nanobind](https://nanobind.readthedocs.io/) >= 2.5
+ * [nanoeigenpy](https://github.com/jrl-umi3218/nanoeigenpy)
 
 ### Building
 
@@ -96,12 +96,10 @@ make && make intall
 
 #### CMake options
 
-By default, the build will use the `python` and `pip` command to install the bindings for the default system version (this behaviour can be used to build the bindings in a given virtualenv). The following options allow to control this behaviour:
+By default, the build enables the nanobind bindings for the default system Python version. The following options control this behaviour:
 
- * `PYTHON_BINDING` Build the python binding (ON/OFF, default: ON)
- * `PYTHON_BINDING_FORCE_PYTHON2`: use `python2` and `pip2` instead of `python` and `pip`
- * `PYTHON_BINDING_FORCE_PYTHON3`: use `python3` and `pip3` instead of `python` and `pip`
- * `PYTHON_BINDING_BUILD_PYTHON2_AND_PYTHON3`: builds two sets of bindings one with `python2` and `pip2`, the other with `python3` and `pip3`
+ * `PYTHON_BINDING` Build the nanobind Python bindings (ON/OFF, default: ON)
+ * `PYTHON_DOCUMENTATION` Build the Python binding documentation (ON/OFF, default: OFF)
  * `BUILD_TESTING` Enable unit tests building (ON/OFF, default: ON)
 
 ### Arch Linux

@@ -50,11 +50,10 @@
               "doc"
             ];
             cmakeFlags = [
-              (lib.cmakeBool "PYTHON_BINDINGS" false)
+              (lib.cmakeBool "PYTHON_BINDING" true)
               (lib.cmakeBool "BUILD_DOCUMENTATION" true)
               (lib.cmakeBool "INSTALL_DOCUMENTATION" true)
-              (lib.cmakeBool "NANOBIND_BINDINGS" true)
-              (lib.cmakeBool "NANOBIND_DOCUMENTATION" true)
+              (lib.cmakeBool "PYTHON_DOCUMENTATION" true)
               (lib.cmakeBool "BENCHMARKS" true)
             ];
             nativeCheckInputs = with pkgs-final; [ python3Packages.pythonImportsCheckHook ];
