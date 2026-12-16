@@ -1,6 +1,7 @@
 var searchData=
 [
-  ['file_0',['File',['../namespacerbd_1_1parsers.html#a8578b943029e74399e94ba9ec80992f4a0b27918290ff5323bea1e3b78a9cf04e',1,'rbd::parsers']]],
-  ['fixed_1',['Fixed',['../classrbd_1_1Joint.html#afff99e26b5eeb3d899af433df385f4fda81b78f2a5f37470430e975ed9436ce1d',1,'rbd::Joint']]],
-  ['free_2',['Free',['../classrbd_1_1Joint.html#afff99e26b5eeb3d899af433df385f4fdab6d9c54c25c59aa44ef674c5b58be044',1,'rbd::Joint']]]
+  ['rev_0',['Rev',['../classrbd_1_1Joint.html#afff99e26b5eeb3d899af433df385f4fdac5b8dc11c03ee56b4eab11623556d65d',1,'rbd::Joint']]],
+  ['revx_1',['RevX',['../classrbd_1_1Joint.html#ab948ec84d396e27779015bccdf303536a27319663df173fa147a2d271e0ef355f',1,'rbd::Joint']]],
+  ['revy_2',['RevY',['../classrbd_1_1Joint.html#ab948ec84d396e27779015bccdf303536a3686aba670ebb2c1a6a3b789114884bd',1,'rbd::Joint']]],
+  ['revz_3',['RevZ',['../classrbd_1_1Joint.html#ab948ec84d396e27779015bccdf303536a432be99df9b9483bee433d8d9f948cc2',1,'rbd::Joint']]]
 ];

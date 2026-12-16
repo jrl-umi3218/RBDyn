@@ -25,25 +25,25 @@
 var NAVTREE =
 [
   [ "RBDyn", "index.html", [
-    [ "Installing", "index.html#autotoc_md0", null ],
-    [ "Ubuntu LTS (22.04, 24.04, 26.04)", "index.html#autotoc_md1", null ],
-    [ "vcpkg", "index.html#autotoc_md2", null ],
-    [ "Homebrew OS X install", "index.html#autotoc_md3", null ],
-    [ "Manually build from source", "index.html#autotoc_md4", [
-      [ "Dependencies", "index.html#autotoc_md5", null ],
-      [ "Building", "index.html#autotoc_md6", [
-        [ "CMake options", "index.html#autotoc_md7", null ]
+    [ "Installing", "index.html#autotoc_md2", null ],
+    [ "Ubuntu LTS (22.04, 24.04, 26.04)", "index.html#autotoc_md3", null ],
+    [ "Nix", "index.html#autotoc_md4", null ],
+    [ "vcpkg", "index.html#autotoc_md5", null ],
+    [ "Homebrew OS X install", "index.html#autotoc_md6", null ],
+    [ "Manually build from source", "index.html#autotoc_md7", [
+      [ "Dependencies", "index.html#autotoc_md8", null ],
+      [ "Building", "index.html#autotoc_md9", [
+        [ "CMake options", "index.html#autotoc_md10", null ]
       ] ],
-      [ "Arch Linux", "index.html#autotoc_md8", null ]
+      [ "Arch Linux", "index.html#autotoc_md11", null ]
     ] ],
-    [ "Documentation", "index.html#autotoc_md9", null ],
+    [ "Documentation", "index.html#autotoc_md12", null ],
+    [ "Todo List", "todo.html", null ],
     [ "Namespaces", "namespaces.html", [
       [ "Namespace List", "namespaces.html", "namespaces_dup" ],
       [ "Namespace Members", "namespacemembers.html", [
         [ "All", "namespacemembers.html", null ],
-        [ "Functions", "namespacemembers_func.html", null ],
-        [ "Typedefs", "namespacemembers_type.html", null ],
-        [ "Enumerations", "namespacemembers_enum.html", null ]
+        [ "Functions", "namespacemembers_func.html", null ]
       ] ]
     ] ],
     [ "Classes", "annotated.html", [
@@ -53,29 +53,24 @@ var NAVTREE =
         [ "All", "functions.html", "functions_dup" ],
         [ "Functions", "functions_func.html", "functions_func" ],
         [ "Variables", "functions_vars.html", null ],
-        [ "Typedefs", "functions_type.html", null ],
         [ "Enumerations", "functions_enum.html", null ],
         [ "Enumerator", "functions_eval.html", null ]
       ] ]
     ] ],
     [ "Files", "files.html", [
-      [ "File List", "files.html", "files_dup" ],
-      [ "File Members", "globals.html", [
-        [ "All", "globals.html", null ],
-        [ "Macros", "globals_defs.html", null ]
-      ] ]
+      [ "File List", "files.html", "files_dup" ]
     ] ]
   ] ]
 ];
 
 var NAVTREEINDEX =
 [
-"Body_8h.html",
-"classrbd_1_1Coriolis.html",
-"classrbd_1_1Joint.html#ab83eff95cf9a6f76ffdcb8a0ab9f2b88",
-"functions_enum.html",
-"structrbd_1_1parsers_1_1Geometry.html#a91ba6c5a035011ff6a22120b1c26c71fa5d27e21c67e97e9527efa6f021626382"
+"Body_8h_source.html",
+"classrbd_1_1Jacobian.html#a30c54e79fa15d7aaec8adb2c2a17bd8c",
+"classrbd_1_1MultiBody.html#ac5d67527b23d83309b47c56a11afe9a0",
+"structrbd_1_1MultiBodyConfig.html#a7f8b9fcb9804bf87505c65a0d6e17785"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+const SYNCONMSG = 'click to disable panel synchronization';
+const SYNCOFFMSG = 'click to enable panel synchronization';
+const LISTOFALLMEMBERS = 'List of all members';

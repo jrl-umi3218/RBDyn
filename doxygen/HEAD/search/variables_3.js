@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['data_0',['data',['../structrbd_1_1parsers_1_1Geometry.html#a88c157efdcc952cc050ff6248c5d02aa',1,'rbd::parsers::Geometry::data'],['../structrbd_1_1parsers_1_1Material.html#aaa2a1eb3605215f2a77903ce486e3f71',1,'rbd::parsers::Material::data']]]
+  ['gravity_0',['gravity',['../structrbd_1_1MultiBodyConfig.html#a0f275f9fe70453bfd32a67b113850e3e',1,'rbd::MultiBodyConfig']]]
 ];

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['parserinput_0',['ParserInput',['../namespacerbd_1_1parsers.html#a8578b943029e74399e94ba9ec80992f4',1,'rbd::parsers']]]
+  ['type_0',['Type',['../classrbd_1_1Joint.html#afff99e26b5eeb3d899af433df385f4fd',1,'rbd::Joint']]]
 ];

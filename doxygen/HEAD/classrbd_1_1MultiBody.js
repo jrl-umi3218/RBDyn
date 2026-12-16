@@ -1,6 +1,5 @@
 var classrbd_1_1MultiBody =
 [
-    [ "MultiBody", "classrbd_1_1MultiBody.html#a04ea02cfae6c4c581b57201974dfe89d", null ],
     [ "MultiBody", "classrbd_1_1MultiBody.html#a433dd52535b93f26189349ee9b483ed2", null ],
     [ "bodies", "classrbd_1_1MultiBody.html#a52767e3de5fcc4325b467c683fe1e200", null ],
     [ "bodies", "classrbd_1_1MultiBody.html#a3374d2c673adf3410c20d0dae9fd1622", null ],
@@ -46,16 +45,7 @@ var classrbd_1_1MultiBody =
     [ "transform", "classrbd_1_1MultiBody.html#a5b7f4cb9987fe80973fe7b99bde82c6a", null ],
     [ "transforms", "classrbd_1_1MultiBody.html#aacbea1ee7bc43c57bbd93c075fdf1a33", null ],
     [ "transforms", "classrbd_1_1MultiBody.html#ac01c18ac025379ba41a086f6306ef82f", null ],
-    [ "bodies_", "classrbd_1_1MultiBody.html#abbea0b9458d4a5bfc17d1821882e78f2", null ],
-    [ "bodyNameToInd_", "classrbd_1_1MultiBody.html#afa2c9103dc0cf11ac2812ffdf63ec738", null ],
-    [ "jointNameToInd_", "classrbd_1_1MultiBody.html#acec6b8cf62e7eccb89057ce2172ca5f7", null ],
     [ "jointPosInDof_", "classrbd_1_1MultiBody.html#ad43385c30d7e2027bbaba0856849e275", null ],
     [ "jointPosInParam_", "classrbd_1_1MultiBody.html#af3e8e697ccb4d4db7a98814cb0ab9fc5", null ],
-    [ "joints_", "classrbd_1_1MultiBody.html#ad61fc07b99a055a49c5ba40435385d79", null ],
-    [ "nrDof_", "classrbd_1_1MultiBody.html#a358cf0709caa5f3e0d535a8194b3c3c3", null ],
-    [ "nrParams_", "classrbd_1_1MultiBody.html#aa2dced12bbf8276ad49415bcd8977f8d", null ],
-    [ "parent_", "classrbd_1_1MultiBody.html#a5a77f6cf7db7dba3b41c47aa71f9758a", null ],
-    [ "pred_", "classrbd_1_1MultiBody.html#a618178f0fe860b33c9fa49c515a1fd0d", null ],
-    [ "succ_", "classrbd_1_1MultiBody.html#a70ad42de3e7c355743d7564e4afdd75c", null ],
     [ "Xt_", "classrbd_1_1MultiBody.html#a03ce12a0f6750122cc20c89421460938", null ]
 ];

@@ -17,7 +17,6 @@ var classrbd_1_1Joint =
       [ "Free", "classrbd_1_1Joint.html#afff99e26b5eeb3d899af433df385f4fdab6d9c54c25c59aa44ef674c5b58be044", null ],
       [ "Fixed", "classrbd_1_1Joint.html#afff99e26b5eeb3d899af433df385f4fda81b78f2a5f37470430e975ed9436ce1d", null ]
     ] ],
-    [ "Joint", "classrbd_1_1Joint.html#a850ef074a8cef78c6a445ed829ed8bf0", null ],
     [ "Joint", "classrbd_1_1Joint.html#aa67c605cda8ec6377bd05319c641e47e", null ],
     [ "Joint", "classrbd_1_1Joint.html#a4d6f669123be6cb78d28963739c59044", null ],
     [ "Joint", "classrbd_1_1Joint.html#a9a6b428b8aca7c270a2f62a298adaf1e", null ],
@@ -35,8 +34,6 @@ var classrbd_1_1Joint =
     [ "motion", "classrbd_1_1Joint.html#aa615dc606b10fe97bb44f4816a5cd417", null ],
     [ "motionSubspace", "classrbd_1_1Joint.html#a47485a627cfa811597432a1ae9039e37", null ],
     [ "name", "classrbd_1_1Joint.html#a39f773585b8789dd2c7bee0df90ceb27", null ],
-    [ "operator!=", "classrbd_1_1Joint.html#a4a28d69933cbf4a7f598f6c0aad8a318", null ],
-    [ "operator==", "classrbd_1_1Joint.html#a12fc0e6f358c45f15bc218c8c77af1d2", null ],
     [ "params", "classrbd_1_1Joint.html#ad5328566a81dc13d2f919262714e195a", null ],
     [ "pose", "classrbd_1_1Joint.html#aa32392fa85a8c5367f24d6b00392d257", null ],
     [ "rotorInertia", "classrbd_1_1Joint.html#a020a6b06d7dc1396071d6985966dc1fb", null ],

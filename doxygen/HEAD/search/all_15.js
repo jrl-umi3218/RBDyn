@@ -1,8 +1,15 @@
 var searchData=
 [
-  ['ubuntu_20lts_2022_2004_2024_2004_2026_2004_0',['Ubuntu LTS (22.04, 24.04, 26.04)',['../index.html#autotoc_md1',1,'']]],
-  ['unknown_1',['UNKNOWN',['../structrbd_1_1parsers_1_1Geometry.html#a91ba6c5a035011ff6a22120b1c26c71fa5d27e21c67e97e9527efa6f021626382',1,'rbd::parsers::Geometry']]],
-  ['updateinertialparameters_2',['updateInertialParameters',['../classrbd_1_1CoMJacobian.html#a4e4431e0895e22ea51a8a24f5031c4d7',1,'rbd::CoMJacobian']]],
-  ['upper_3',['upper',['../structrbd_1_1parsers_1_1Limits.html#a1a2dbbeff9c4c34ffc5466c4081fb0f4',1,'rbd::parsers::Limits']]],
-  ['urdf_2eh_4',['urdf.h',['../urdf_8h.html',1,'']]]
+  ['tanaccel_0',['tanAccel',['../classrbd_1_1Joint.html#a795bc4abe7295b7132fcf09af1af4561',1,'rbd::Joint']]],
+  ['testsuiteconfiguration_1',['TestSuiteConfiguration',['../structrbd_1_1TestSuiteConfiguration.html',1,'rbd']]],
+  ['texture_2',['Texture',['../structrbd_1_1parsers_1_1Material_1_1Texture.html',1,'rbd::parsers::Material']]],
+  ['todo_20list_3',['Todo List',['../todo.html',1,'']]],
+  ['transform_4',['transform',['../classrbd_1_1MultiBody.html#acb1f9945604927de9f305f4e552da076',1,'rbd::MultiBody::transform(int num) const'],['../classrbd_1_1MultiBody.html#a5b7f4cb9987fe80973fe7b99bde82c6a',1,'rbd::MultiBody::transform(int num, const sva::PTransformd &amp;Xt)']]],
+  ['transform_5finertia_5',['transform_inertia',['../structrbd_1_1parsers_1_1ParserParameters.html#aa628bd54be31785aef27e9e1a631f9a3',1,'rbd::parsers::ParserParameters']]],
+  ['transform_5finertia_5f_6',['transform_inertia_',['../structrbd_1_1parsers_1_1ParserParameters.html#a47eed90746af3dc052c388af15e65da5',1,'rbd::parsers::ParserParameters']]],
+  ['transforms_7',['transforms',['../classrbd_1_1MultiBody.html#aacbea1ee7bc43c57bbd93c075fdf1a33',1,'rbd::MultiBody::transforms() const'],['../classrbd_1_1MultiBody.html#ac01c18ac025379ba41a086f6306ef82f',1,'rbd::MultiBody::transforms(std::vector&lt; sva::PTransformd &gt; Xt)']]],
+  ['translatebodyjacobian_8',['translateBodyJacobian',['../classrbd_1_1Jacobian.html#a01955d0a6b1f70ead90aa5b1ae4bf452',1,'rbd::Jacobian']]],
+  ['translatejacobian_9',['translateJacobian',['../classrbd_1_1Jacobian.html#a8bba1bc1bf8dcb2b49e7a9f6e7f25399',1,'rbd::Jacobian']]],
+  ['type_10',['Type',['../classrbd_1_1Joint.html#afff99e26b5eeb3d899af433df385f4fd',1,'rbd::Joint']]],
+  ['type_11',['type',['../classrbd_1_1Joint.html#adcb6884d99bbd90f945050fed9d7ede5',1,'rbd::Joint']]]
 ];

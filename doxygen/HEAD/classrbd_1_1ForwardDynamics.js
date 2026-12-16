@@ -1,6 +1,5 @@
 var classrbd_1_1ForwardDynamics =
 [
-    [ "ForwardDynamics", "classrbd_1_1ForwardDynamics.html#ae259468b4893dec148ecc09b9e4a1b6b", null ],
     [ "ForwardDynamics", "classrbd_1_1ForwardDynamics.html#aa22bfb5dd27b0397ae8346562e4c24f8", null ],
     [ "C", "classrbd_1_1ForwardDynamics.html#a869b87a4f7e00b41bdad9d9f37a9888c", null ],
     [ "computeC", "classrbd_1_1ForwardDynamics.html#a6a5e452fdaf1b01afacccc972bc86190", null ],

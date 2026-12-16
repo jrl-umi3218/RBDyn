@@ -1,14 +1,14 @@
 var annotated_dup =
 [
     [ "rbd", "namespacerbd.html", [
-      [ "parsers", "namespacerbd_1_1parsers.html", [
+      [ "parsers", null, [
         [ "Geometry", "structrbd_1_1parsers_1_1Geometry.html", "structrbd_1_1parsers_1_1Geometry" ],
-        [ "Limits", "structrbd_1_1parsers_1_1Limits.html", "structrbd_1_1parsers_1_1Limits" ],
+        [ "Limits", "structrbd_1_1parsers_1_1Limits.html", null ],
         [ "Material", "structrbd_1_1parsers_1_1Material.html", "structrbd_1_1parsers_1_1Material" ],
         [ "ParserParameters", "structrbd_1_1parsers_1_1ParserParameters.html", "structrbd_1_1parsers_1_1ParserParameters" ],
-        [ "ParserResult", "structrbd_1_1parsers_1_1ParserResult.html", "structrbd_1_1parsers_1_1ParserResult" ],
-        [ "RBDynFromYAML", "classrbd_1_1parsers_1_1RBDynFromYAML.html", "classrbd_1_1parsers_1_1RBDynFromYAML" ],
-        [ "Visual", "structrbd_1_1parsers_1_1Visual.html", "structrbd_1_1parsers_1_1Visual" ]
+        [ "ParserResult", "structrbd_1_1parsers_1_1ParserResult.html", null ],
+        [ "RBDynFromYAML", "classrbd_1_1parsers_1_1RBDynFromYAML.html", null ],
+        [ "Visual", "structrbd_1_1parsers_1_1Visual.html", null ]
       ] ],
       [ "Block", "structrbd_1_1Block.html", "structrbd_1_1Block" ],
       [ "Body", "classrbd_1_1Body.html", "classrbd_1_1Body" ],
@@ -26,6 +26,7 @@ var annotated_dup =
       [ "Joint", "classrbd_1_1Joint.html", "classrbd_1_1Joint" ],
       [ "MultiBody", "classrbd_1_1MultiBody.html", "classrbd_1_1MultiBody" ],
       [ "MultiBodyConfig", "structrbd_1_1MultiBodyConfig.html", "structrbd_1_1MultiBodyConfig" ],
-      [ "MultiBodyGraph", "classrbd_1_1MultiBodyGraph.html", "classrbd_1_1MultiBodyGraph" ]
+      [ "MultiBodyGraph", "classrbd_1_1MultiBodyGraph.html", "classrbd_1_1MultiBodyGraph" ],
+      [ "TestSuiteConfiguration", "structrbd_1_1TestSuiteConfiguration.html", null ]
     ] ]
 ];

@@ -1,6 +1,5 @@
 var classrbd_1_1CentroidalMomentumMatrix =
 [
-    [ "CentroidalMomentumMatrix", "classrbd_1_1CentroidalMomentumMatrix.html#a6b55e44910a80fa9c05088fe5c77fb1b", null ],
     [ "CentroidalMomentumMatrix", "classrbd_1_1CentroidalMomentumMatrix.html#a7ef581ba6472f63b0dadc3baf432dc2d", null ],
     [ "CentroidalMomentumMatrix", "classrbd_1_1CentroidalMomentumMatrix.html#a3b491ce6fbfdc95443bf49d1e1f9b5ea", null ],
     [ "computeMatrix", "classrbd_1_1CentroidalMomentumMatrix.html#a0f8b409e01c66bf4f81cb11b67a6d3d2", null ],
