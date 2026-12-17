@@ -4,7 +4,9 @@
 *.swp
 CMakeLists.txt.user*
 *.autosave
+.cache/
 build*
 compile_commands.json
-result*
+result
+result-doc
 .direnv/

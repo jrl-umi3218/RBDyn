@@ -283,11 +283,11 @@
         "with-ros-trigger": "with-ros-trigger"
       },
       "locked": {
-        "lastModified": 1795536829,
-        "narHash": "sha256-y01OP+58iygu78jPs7YV6S/C9MfoTR5WDAz2CvDg9Tk=",
+        "lastModified": 1795704133,
+        "narHash": "sha256-3yqoVCujuIdbZYjsFfmHOsDX/cYtcYHSX9Ck74iawyg=",
         "owner": "mc-rtc",
         "repo": "nixpkgs",
-        "rev": "cb289da1c2cab8d5f3959700b29697c9fa020185",
+        "rev": "445a2a1b145e172cb4600387b088070e1a925edf",
         "type": "github"
       },
       "original": {
@@ -365,7 +365,8 @@
     },
     "root": {
       "inputs": {
-        "mc-rtc-nix": "mc-rtc-nix"
+        "mc-rtc-nix": "mc-rtc-nix",
+        "spacevecalg": "spacevecalg"
       }
     },
     "rosdistro": {
@@ -381,6 +382,27 @@
       "original": {
         "owner": "ros",
         "repo": "rosdistro",
+        "type": "github"
+      }
+    },
+    "spacevecalg": {
+      "inputs": {
+        "mc-rtc-nix": [
+          "mc-rtc-nix"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795019545,
+        "narHash": "sha256-w9PPRQAsj3sGehaqLJ2fjTs2dGEv8kDZKRdVQ0WUJAM=",
+        "owner": "jrl-umi3218",
+        "repo": "SpaceVecAlg",
+        "rev": "4b1591e4a6739e65ca704b7b21a1fb10b0a81dec",
+        "type": "github"
+      },
+      "original": {
+        "owner": "jrl-umi3218",
+        "ref": "pull/74/head",
+        "repo": "SpaceVecAlg",
         "type": "github"
       }
     },
