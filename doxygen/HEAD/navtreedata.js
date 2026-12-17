@@ -65,10 +65,10 @@ var NAVTREE =
 
 var NAVTREEINDEX =
 [
-"_body_8h_source.html",
-"classrbd_1_1_jacobian.html#a30c54e79fa15d7aaec8adb2c2a17bd8c",
-"classrbd_1_1_multi_body.html#ac5d67527b23d83309b47c56a11afe9a0",
-"structrbd_1_1_multi_body_config.html#a7f8b9fcb9804bf87505c65a0d6e17785"
+"Body_8h_source.html",
+"classrbd_1_1Jacobian.html#a30c54e79fa15d7aaec8adb2c2a17bd8c",
+"classrbd_1_1MultiBody.html#ac5d67527b23d83309b47c56a11afe9a0",
+"structrbd_1_1MultiBodyConfig.html#a7f8b9fcb9804bf87505c65a0d6e17785"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';
