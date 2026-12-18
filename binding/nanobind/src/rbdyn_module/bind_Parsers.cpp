@@ -17,6 +17,7 @@ namespace
 {
 struct GeometryEqual : boost::static_visitor<bool>
 {
+  GeometryEqual() = default;
   template<typename A, typename B>
   bool operator()(const A &, const B &) const
   {
