@@ -4,8 +4,9 @@ RBDyn
 [![License](https://img.shields.io/badge/License-BSD%202--Clause-green.svg)](https://opensource.org/licenses/BSD-2-Clause)
 [![Hosted By: Cloudsmith](https://img.shields.io/badge/OSS%20hosting%20by-cloudsmith-blue?logo=cloudsmith)](https://cloudsmith.com)
 [![CI](https://github.com/jrl-umi3218/RBDyn/workflows/CI%20of%20RBDyn/badge.svg?branch=master)](https://github.com/jrl-umi3218/RBDyn/actions?query=workflow%3A%22CI+of+RBDyn%22)
-[![API Documentation](https://img.shields.io/badge/doxygen-online-brightgreen?logo=read-the-docs&label=doxygen&style=flat)](http://jrl-umi3218.github.io/RBDyn/doxygen/HEAD/index.html)
-[![Python Documentation](https://img.shields.io/badge/docs-sphinx-online?style=flat&logo=read-the-docs)]([http://jrl-umi3218.github.io/RBDyn/nanobind/HEAD/index.html)
+[![Nix](https://github.com/jrl-umi3218/RBDyn/workflows/CI%20-%20Nix/badge.svg?branch=master)](https://github.com/jrl-umi3218/RBDyn/actions?query=workflow%3A%22CI+-+Nix%22)
+[![API Documentation](https://img.shields.io/badge/doxygen-online-brightgreen?style=flat&logo=doxygen)](http://jrl-umi3218.github.io/RBDyn/doxygen/HEAD/index.html)
+[![Sphinx](https://img.shields.io/badge/sphinx-online-brightgreen?style=flat&logo=sphinx)](http://jrl-umi3218.github.io/RBDyn/nanobind/HEAD/index.html)
 
 RBDyn provides a set of classes and functions to model the dynamics of rigid body systems.
 
