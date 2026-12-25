@@ -283,11 +283,11 @@
         "with-ros-trigger": "with-ros-trigger"
       },
       "locked": {
-        "lastModified": 1795704133,
-        "narHash": "sha256-3yqoVCujuIdbZYjsFfmHOsDX/cYtcYHSX9Ck74iawyg=",
+        "lastModified": 1797756704,
+        "narHash": "sha256-k7ytQzyF4u9MgNEnRlYhSBAwCGxXtgLs/US3ooM5OLA=",
         "owner": "mc-rtc",
         "repo": "nixpkgs",
-        "rev": "445a2a1b145e172cb4600387b088070e1a925edf",
+        "rev": "19a73ffb24cab0cae447bff7888d2ee79a3b4e30",
         "type": "github"
       },
       "original": {
