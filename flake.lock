@@ -392,11 +392,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795019545,
-        "narHash": "sha256-w9PPRQAsj3sGehaqLJ2fjTs2dGEv8kDZKRdVQ0WUJAM=",
+        "lastModified": 1797535849,
+        "narHash": "sha256-pEazCb9GiE4b4TQEEZQOzM2bcGZp7ROMThYdgHU05n8=",
         "owner": "jrl-umi3218",
         "repo": "SpaceVecAlg",
-        "rev": "4b1591e4a6739e65ca704b7b21a1fb10b0a81dec",
+        "rev": "ef6f1fb1f8910b192e6e1e882146a78dc08087dd",
         "type": "github"
       },
       "original": {
